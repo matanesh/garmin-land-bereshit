@@ -1,0 +1,2535 @@
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; @symbol_importdef<2> = [Storage,1,26,33]; ]
+import Toybox.Application.Storage;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 4; @position = 6; @symbol_constdef = [LB_STATE_START,4,6,20]; ]
+const LB_STATE_START = 0;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 5; @position = 6; @symbol_constdef = [LB_STATE_PLAYING,5,6,22]; ]
+const LB_STATE_PLAYING = 1;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 6; @position = 6; @symbol_constdef = [LB_STATE_PAUSED,6,6,21]; ]
+const LB_STATE_PAUSED = 2;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 7; @position = 6; @symbol_constdef = [LB_STATE_SUCCESS,7,6,22]; ]
+const LB_STATE_SUCCESS = 3;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 8; @position = 6; @symbol_constdef = [LB_STATE_CRASH,8,6,20]; ]
+const LB_STATE_CRASH = 4;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 10; @position = 6; @symbol_constdef = [LB_EVENT_NONE,10,6,19]; ]
+const LB_EVENT_NONE = 0;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 11; @position = 6; @symbol_constdef = [LB_EVENT_THRUST,11,6,21]; ]
+const LB_EVENT_THRUST = 1;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 12; @position = 6; @symbol_constdef = [LB_EVENT_SUCCESS,12,6,22]; ]
+const LB_EVENT_SUCCESS = 2;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 13; @position = 6; @symbol_constdef = [LB_EVENT_CRASH,13,6,20]; ]
+const LB_EVENT_CRASH = 3;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 15; @position = 6; @symbol_constdef = [LB_SCREEN_W,15,6,17]; ]
+const LB_SCREEN_W = 390;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 16; @position = 6; @symbol_constdef = [LB_SCREEN_H,16,6,17]; ]
+const LB_SCREEN_H = 390;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 17; @position = 6; @symbol_constdef = [LB_SAFE_LEFT,17,6,18]; ]
+const LB_SAFE_LEFT = 38;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 18; @position = 6; @symbol_constdef = [LB_SAFE_RIGHT,18,6,19]; ]
+const LB_SAFE_RIGHT = 352;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 19; @position = 6; @symbol_constdef = [LB_SAFE_TOP,19,6,17]; ]
+const LB_SAFE_TOP = 34;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 20; @position = 6; @symbol_constdef = [LB_SAFE_BOTTOM,20,6,20]; ]
+const LB_SAFE_BOTTOM = 354;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 21; @position = 6; @symbol_constdef = [LB_SCALE,21,6,14]; ]
+const LB_SCALE = 10;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 22; @position = 6; @symbol_constdef = [LB_TICK_MS,22,6,16]; ]
+const LB_TICK_MS = 50;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 23; @position = 6; @symbol_constdef = [LB_POINT_COUNT,23,6,20]; ]
+const LB_POINT_COUNT = 10;
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 24; @position = 6; @symbol_constdef = [LB_STORAGE_KEY,24,6,20]; ]
+const LB_STORAGE_KEY = "lbHighScore";
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 26; @symbol_classdef = [LandBereshitGame,26,6,22]; ]
+class LandBereshitGame {
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 26; ]
+    <init> {
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 27 15 ]
+        symbol [ LB_STATE_START %tmp.2 27 33 47 ];
+        %tmp.2 = getv ? :LB_STATE_START;
+        putv self :state %tmp.2;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 50 16 ]
+        symbol [ LB_POINT_COUNT %tmp.5 50 44 58 ];
+        %tmp.5 = getv ? :LB_POINT_COUNT;
+        %tmp.3 = newa %tmp.5;
+        %tmp.6 = as %tmp.3 Array<Number>;
+        symbol [ Array %tmp.6 50 63 68 ];
+        symbol [ Number %tmp.6 50 69 75 ];
+        putv self :_tx %tmp.6;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 51 16 ]
+        symbol [ LB_POINT_COUNT %tmp.9 51 44 58 ];
+        %tmp.9 = getv ? :LB_POINT_COUNT;
+        %tmp.7 = newa %tmp.9;
+        %tmp.10 = as %tmp.7 Array<Number>;
+        symbol [ Array %tmp.10 51 63 68 ];
+        symbol [ Number %tmp.10 51 69 75 ];
+        putv self :_ty %tmp.10;
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 26; ]
+    static
+    <init> {
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 27; @position = 15; @symbol_vardef = [state,27,15,20]; @symbol_type<0> = [Number,27,24,30]; ]
+    public
+    var state as Number;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 28; @position = 15; @symbol_vardef = [level,28,15,20]; @symbol_type<0> = [Number,28,24,30]; ]
+    public
+    var level as Number = 1;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 29; @position = 15; @symbol_vardef = [score,29,15,20]; @symbol_type<0> = [Number,29,24,30]; ]
+    public
+    var score as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 30; @position = 15; @symbol_vardef = [highScore,30,15,24]; @symbol_type<0> = [Number,30,28,34]; ]
+    public
+    var highScore as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 31; @position = 15; @symbol_vardef = [fuel,31,15,19]; @symbol_type<0> = [Number,31,23,29]; ]
+    public
+    var fuel as Number = 100;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 32; @position = 15; @symbol_vardef = [x,32,15,16]; @symbol_type<0> = [Number,32,20,26]; ]
+    public
+    var x as Number = 1950;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 33; @position = 15; @symbol_vardef = [y,33,15,16]; @symbol_type<0> = [Number,33,20,26]; ]
+    public
+    var y as Number = 760;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 34; @position = 15; @symbol_vardef = [vx,34,15,17]; @symbol_type<0> = [Number,34,21,27]; ]
+    public
+    var vx as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 35; @position = 15; @symbol_vardef = [vy,35,15,17]; @symbol_type<0> = [Number,35,21,27]; ]
+    public
+    var vy as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 36; @position = 15; @symbol_vardef = [angle,36,15,20]; @symbol_type<0> = [Number,36,24,30]; ]
+    public
+    var angle as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 37; @position = 15; @symbol_vardef = [crashReason,37,15,26]; @symbol_type<0> = [String,37,30,36]; ]
+    public
+    var crashReason as String = "";
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 38; @position = 15; @symbol_vardef = [lastFuelBonus,38,15,28]; @symbol_type<0> = [Number,38,32,38]; ]
+    public
+    var lastFuelBonus as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 39; @position = 15; @symbol_vardef = [lastCleanBonus,39,15,29]; @symbol_type<0> = [Number,39,33,39]; ]
+    public
+    var lastCleanBonus as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 40; @position = 15; @symbol_vardef = [isNewHighScore,40,15,29]; @symbol_type<0> = [Boolean,40,33,40]; ]
+    public
+    var isNewHighScore as Boolean = false;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 41; @position = 15; @symbol_vardef = [thrusting,41,15,24]; @symbol_type<0> = [Boolean,41,28,35]; ]
+    public
+    var thrusting as Boolean = false;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 43; @position = 16; @symbol_vardef = [_leftHeld,43,16,25]; @symbol_type<0> = [Boolean,43,29,36]; ]
+    private
+    var _leftHeld as Boolean = false;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 44; @position = 16; @symbol_vardef = [_rightHeld,44,16,26]; @symbol_type<0> = [Boolean,44,30,37]; ]
+    private
+    var _rightHeld as Boolean = false;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 45; @position = 16; @symbol_vardef = [_thrustHeld,45,16,27]; @symbol_type<0> = [Boolean,45,31,38]; ]
+    private
+    var _thrustHeld as Boolean = false;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 46; @position = 16; @symbol_vardef = [_lastThrustHeld,46,16,31]; @symbol_type<0> = [Boolean,46,35,42]; ]
+    private
+    var _lastThrustHeld as Boolean = false;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 47; @position = 16; @symbol_vardef = [_tapThrustTicks,47,16,31]; @symbol_type<0> = [Number,47,35,41]; ]
+    private
+    var _tapThrustTicks as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 48; @position = 16; @symbol_vardef = [_tick,48,16,21]; @symbol_type<0> = [Number,48,25,31]; ]
+    private
+    var _tick as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 49; @position = 16; @symbol_vardef = [_anim,49,16,21]; @symbol_type<0> = [Number,49,25,31]; ]
+    private
+    var _anim as Number = 0;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 50; @position = 16; @symbol_vardef = [_tx,50,16,19]; @symbol_type<0> = [Array,50,23,28]; @symbol_type<1> = [Number,50,29,35]; ]
+    private
+    var _tx as Array<Number>;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 51; @position = 16; @symbol_vardef = [_ty,51,16,19]; @symbol_type<0> = [Array,51,23,28]; @symbol_type<1> = [Number,51,29,35]; ]
+    private
+    var _ty as Array<Number>;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 52; @position = 16; @symbol_vardef = [_padLeft,52,16,24]; @symbol_type<0> = [Number,52,28,34]; ]
+    private
+    var _padLeft as Number = 142;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 53; @position = 16; @symbol_vardef = [_padRight,53,16,25]; @symbol_type<0> = [Number,53,29,35]; ]
+    private
+    var _padRight as Number = 248;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 54; @position = 16; @symbol_vardef = [_padY,54,16,21]; @symbol_type<0> = [Number,54,25,31]; ]
+    private
+    var _padY as Number = 318;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 55; @position = 16; @symbol_vardef = [_gravity,55,16,24]; @symbol_type<0> = [Number,55,28,34]; ]
+    private
+    var _gravity as Number = 2;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 56; @position = 16; @symbol_vardef = [_thrustPower,56,16,28]; @symbol_type<0> = [Number,56,32,38]; ]
+    private
+    var _thrustPower as Number = 5;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 57; @position = 16; @symbol_vardef = [_fuelBurn,57,16,25]; @symbol_type<0> = [Number,57,29,35]; ]
+    private
+    var _fuelBurn as Number = 1;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 58; @position = 16; @symbol_vardef = [_rotationSpeed,58,16,30]; @symbol_type<0> = [Number,58,34,40]; ]
+    private
+    var _rotationSpeed as Number = 4;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 59; @position = 16; @symbol_vardef = [_safeVy,59,16,23]; @symbol_type<0> = [Number,59,27,33]; ]
+    private
+    var _safeVy as Number = 13;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 60; @position = 16; @symbol_vardef = [_safeVx,60,16,23]; @symbol_type<0> = [Number,60,27,33]; ]
+    private
+    var _safeVx as Number = 11;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 61; @position = 16; @symbol_vardef = [_safeAngle,61,16,26]; @symbol_type<0> = [Number,61,30,36]; ]
+    private
+    var _safeAngle as Number = 11;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 62; @position = 16; @symbol_vardef = [_padBonus,62,16,25]; @symbol_type<0> = [Number,62,29,35]; ]
+    private
+    var _padBonus as Number = 1;
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 64; @symbol_functiondef = [initialize,64,20,30]; ]
+    public
+    function initialize() as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_64_33_69_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 65 8 ]
+        %tmp.1 = self;
+        symbol [ readHighScore %tmp.2 65 8 21 ];
+        %tmp.2 = getv function %tmp.1 :readHighScore;
+        invoke %tmp.1 %tmp.2();
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 66 8 ]
+        for @_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_test @_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_incr @_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_init:
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_begin" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_end" ]
+        %i.1 = local;
+        symbol [ i %i.1 66 17 18 ];
+        %tmp.3 = 0;
+        lputv %i.1 %tmp.3;
+        symbol [ i %i.1 66 17 18 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_test:
+        %tmp.4 = lgetv %i.1;
+        symbol [ i %tmp.4 66 24 25 ];
+        symbol [ LB_POINT_COUNT %tmp.6 66 28 42 ];
+        %tmp.6 = getv ? :LB_POINT_COUNT;
+        %tmp.7 = lt %tmp.4 %tmp.6;
+        bf %tmp.7 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_begin:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_49_66_77_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 66 51 ]
+        symbol [ _tx %tmp.8 66 51 54 ];
+        %tmp.8 = getv self :_tx;
+        %tmp.9 = 0;
+        %tmp.10 = lgetv %i.1;
+        symbol [ i %tmp.10 66 55 56 ];
+        aputv %tmp.8 %tmp.10 %tmp.9;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 66 63 ]
+        symbol [ _ty %tmp.11 66 63 66 ];
+        %tmp.11 = getv self :_ty;
+        %tmp.12 = 330;
+        %tmp.13 = lgetv %i.1;
+        symbol [ i %tmp.13 66 67 68 ];
+        aputv %tmp.11 %tmp.13 %tmp.12;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_49_66_77_stop:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_incr:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 66 ]
+        %tmp.16 = lgetv %i.1;
+        symbol [ i %tmp.16 66 44 45 ];
+        %tmp.17 = add %tmp.16 1;
+        lputv %i.1 %tmp.17;
+        symbol [ i %i.1 66 44 45 ];
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_test;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_66_8_66_77_for_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 67 8 ]
+        %tmp.18 = self;
+        symbol [ setupLevel %tmp.19 67 8 18 ];
+        %tmp.19 = getv function %tmp.18 :setupLevel;
+        %tmp.20 = 1;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 68 8 ]
+        symbol [ LB_STATE_START %tmp.22 68 16 30 ];
+        %tmp.22 = getv ? :LB_STATE_START;
+        symbol [ state ? 68 8 13 ];
+        putv self :state %tmp.22;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_64_33_69_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 71; @symbol_functiondef = [readHighScore,71,21,34]; ]
+    private
+    function readHighScore() as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_45_71_145_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 71 47 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_45_71_145_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_45_71_145_stop" ]
+        %saved.1 = local;
+        symbol [ saved %saved.1 71 51 56 ];
+        symbol [ Storage %tmp.1 71 59 66 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.2 71 67 75 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        symbol [ LB_STORAGE_KEY %tmp.4 71 76 90 ];
+        %tmp.4 = getv ? :LB_STORAGE_KEY;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
+        lputv %saved.1 %tmp.5;
+        symbol [ saved %saved.1 71 51 56 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 71 93 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_93_71_143_if_stmt:
+        %tmp.6 = lgetv %saved.1;
+        symbol [ saved %tmp.6 71 97 102 ];
+        symbol [ Number %tmp.8 71 114 120 ];
+        %tmp.8 = getv ? :Number;
+        %tmp.9 = isa %tmp.6 %tmp.8;
+        bf %tmp.9 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_93_71_143_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_93_71_143_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_122_71_143_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 71 124 ]
+        %tmp.10 = lgetv %saved.1;
+        symbol [ saved %tmp.10 71 136 141 ];
+        %tmp.11 = as %tmp.10 { (Number) };
+        symbol [ highScore ? 71 124 133 ];
+        putv self :highScore %tmp.11;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_122_71_143_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_93_71_143_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_93_71_143_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_71_45_71_145_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 72; @symbol_functiondef = [saveHighScore,72,21,34]; ]
+    private
+    function saveHighScore() as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_45_72_114_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 72 47 ]
+        try @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_beginTry @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_endTry @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_catch @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_finally;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_beginTry:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_51_72_98_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 72 53 ]
+        symbol [ Storage %tmp.1 72 53 60 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 72 61 69 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        symbol [ LB_STORAGE_KEY %tmp.4 72 70 84 ];
+        %tmp.4 = getv ? :LB_STORAGE_KEY;
+        symbol [ highScore %tmp.6 72 86 95 ];
+        %tmp.6 = getv ? :highScore;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_51_72_98_stop:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_endTry:
+        jsr @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_finally;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_catch:
+        %tmp.7 = exception;
+        push %tmp.7;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 72 100 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_catch" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_100_72_112_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 72 107 108 ];
+        %tmp.8 = dup %tmp.7;
+        lputv %e.1 %tmp.8;
+        symbol [ e %e.1 72 107 108 ];
+        jsr @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_finally;
+        pop;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_100_72_112_end:
+        try @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_catch @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_100_72_112_end @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_100_72_112_end @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_finally;
+        jsr @_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_finally;
+        throw %tmp.7;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_finally:
+        jsrret;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_47_72_112_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_72_45_72_114_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 74; @symbol_functiondef = [startOrAdvance,74,20,34]; @symbol_return<0> = [Number,74,40,46]; ]
+    public
+    function startOrAdvance() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_74_47_80_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_8_75_152_if_stmt:
+        symbol [ state %tmp.2 75 12 17 ];
+        %tmp.2 = getv ? :state;
+        symbol [ LB_STATE_START %tmp.4 75 21 35 ];
+        %tmp.4 = getv ? :LB_STATE_START;
+        %tmp.5 = eq %tmp.2 %tmp.4;
+        bf %tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_8_75_152_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_8_75_152_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_37_75_152_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 39 ]
+        %tmp.6 = 1;
+        symbol [ level ? 75 39 44 ];
+        putv self :level %tmp.6;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 50 ]
+        %tmp.7 = 0;
+        symbol [ score ? 75 50 55 ];
+        putv self :score %tmp.7;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 61 ]
+        %tmp.8 = false;
+        symbol [ isNewHighScore ? 75 61 75 ];
+        putv self :isNewHighScore %tmp.8;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 85 ]
+        %tmp.9 = self;
+        symbol [ setupLevel %tmp.10 75 85 95 ];
+        %tmp.10 = getv function %tmp.9 :setupLevel;
+        symbol [ level %tmp.12 75 96 101 ];
+        %tmp.12 = getv ? :level;
+        invoke %tmp.9 %tmp.10(%tmp.12);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 104 ]
+        symbol [ LB_STATE_PLAYING %tmp.14 75 112 128 ];
+        %tmp.14 = getv ? :LB_STATE_PLAYING;
+        symbol [ state ? 75 104 109 ];
+        putv self :state %tmp.14;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 75 130 ]
+        symbol [ LB_EVENT_NONE %tmp.16 75 137 150 ];
+        %tmp.16 = getv ? :LB_EVENT_NONE;
+        ret %tmp.16;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_37_75_152_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_8_75_152_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_75_8_75_152_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 76 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_8_76_88_if_stmt:
+        symbol [ state %tmp.18 76 12 17 ];
+        %tmp.18 = getv ? :state;
+        symbol [ LB_STATE_PAUSED %tmp.20 76 21 36 ];
+        %tmp.20 = getv ? :LB_STATE_PAUSED;
+        %tmp.21 = eq %tmp.18 %tmp.20;
+        bf %tmp.21 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_8_76_88_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_8_76_88_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_38_76_88_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 76 40 ]
+        symbol [ LB_STATE_PLAYING %tmp.23 76 48 64 ];
+        %tmp.23 = getv ? :LB_STATE_PLAYING;
+        symbol [ state ? 76 40 45 ];
+        putv self :state %tmp.23;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 76 66 ]
+        symbol [ LB_EVENT_NONE %tmp.25 76 73 86 ];
+        %tmp.25 = getv ? :LB_EVENT_NONE;
+        ret %tmp.25;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_38_76_88_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_8_76_88_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_76_8_76_88_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 77 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_8_77_120_if_stmt:
+        symbol [ state %tmp.27 77 12 17 ];
+        %tmp.27 = getv ? :state;
+        symbol [ LB_STATE_SUCCESS %tmp.29 77 21 37 ];
+        %tmp.29 = getv ? :LB_STATE_SUCCESS;
+        %tmp.30 = eq %tmp.27 %tmp.29;
+        bf %tmp.30 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_8_77_120_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_8_77_120_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_39_77_120_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 77 41 ]
+        symbol [ level %tmp.31 77 41 46 ];
+        %tmp.31 = getv self :level;
+        %tmp.32 = 1;
+        %tmp.33 = add %tmp.31 %tmp.32;
+        symbol [ level ? 77 41 46 ];
+        putv self :level dup %tmp.33;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 77 53 ]
+        %tmp.34 = self;
+        symbol [ setupLevel %tmp.35 77 53 63 ];
+        %tmp.35 = getv function %tmp.34 :setupLevel;
+        symbol [ level %tmp.37 77 64 69 ];
+        %tmp.37 = getv ? :level;
+        invoke %tmp.34 %tmp.35(%tmp.37);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 77 72 ]
+        symbol [ LB_STATE_PLAYING %tmp.39 77 80 96 ];
+        %tmp.39 = getv ? :LB_STATE_PLAYING;
+        symbol [ state ? 77 72 77 ];
+        putv self :state %tmp.39;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 77 98 ]
+        symbol [ LB_EVENT_NONE %tmp.41 77 105 118 ];
+        %tmp.41 = getv ? :LB_EVENT_NONE;
+        ret %tmp.41;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_39_77_120_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_8_77_120_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_77_8_77_120_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 78 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_8_78_106_if_stmt:
+        symbol [ state %tmp.43 78 12 17 ];
+        %tmp.43 = getv ? :state;
+        symbol [ LB_STATE_CRASH %tmp.45 78 21 35 ];
+        %tmp.45 = getv ? :LB_STATE_CRASH;
+        %tmp.46 = eq %tmp.43 %tmp.45;
+        bf %tmp.46 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_8_78_106_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_8_78_106_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_37_78_106_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 78 39 ]
+        %tmp.47 = self;
+        symbol [ setupLevel %tmp.48 78 39 49 ];
+        %tmp.48 = getv function %tmp.47 :setupLevel;
+        symbol [ level %tmp.50 78 50 55 ];
+        %tmp.50 = getv ? :level;
+        invoke %tmp.47 %tmp.48(%tmp.50);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 78 58 ]
+        symbol [ LB_STATE_PLAYING %tmp.52 78 66 82 ];
+        %tmp.52 = getv ? :LB_STATE_PLAYING;
+        symbol [ state ? 78 58 63 ];
+        putv self :state %tmp.52;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 78 84 ]
+        symbol [ LB_EVENT_NONE %tmp.54 78 91 104 ];
+        %tmp.54 = getv ? :LB_EVENT_NONE;
+        ret %tmp.54;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_37_78_106_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_8_78_106_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_78_8_78_106_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 79 8 ]
+        symbol [ LB_EVENT_NONE %tmp.56 79 15 28 ];
+        %tmp.56 = getv ? :LB_EVENT_NONE;
+        ret %tmp.56;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_74_47_80_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 82; @symbol_functiondef = [pauseOrBack,82,20,31]; @symbol_return<0> = [Boolean,82,37,44]; ]
+    public
+    function pauseOrBack() as Boolean {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_45_82_205_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 47 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_47_82_118_if_stmt:
+        symbol [ state %tmp.2 82 51 56 ];
+        %tmp.2 = getv ? :state;
+        symbol [ LB_STATE_PLAYING %tmp.4 82 60 76 ];
+        %tmp.4 = getv ? :LB_STATE_PLAYING;
+        %tmp.5 = eq %tmp.2 %tmp.4;
+        bf %tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_47_82_118_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_47_82_118_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_78_82_118_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 80 ]
+        symbol [ LB_STATE_PAUSED %tmp.7 82 88 103 ];
+        %tmp.7 = getv ? :LB_STATE_PAUSED;
+        symbol [ state ? 82 80 85 ];
+        putv self :state %tmp.7;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 105 ]
+        %tmp.8 = true;
+        ret %tmp.8;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_78_82_118_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_47_82_118_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_47_82_118_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 120 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_120_82_189_if_stmt:
+        symbol [ state %tmp.10 82 124 129 ];
+        %tmp.10 = getv ? :state;
+        symbol [ LB_STATE_PAUSED %tmp.12 82 133 148 ];
+        %tmp.12 = getv ? :LB_STATE_PAUSED;
+        %tmp.13 = eq %tmp.10 %tmp.12;
+        bf %tmp.13 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_120_82_189_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_120_82_189_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_150_82_189_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 152 ]
+        symbol [ LB_STATE_START %tmp.15 82 160 174 ];
+        %tmp.15 = getv ? :LB_STATE_START;
+        symbol [ state ? 82 152 157 ];
+        putv self :state %tmp.15;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 176 ]
+        %tmp.16 = true;
+        ret %tmp.16;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_150_82_189_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_120_82_189_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_120_82_189_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 82 191 ]
+        %tmp.17 = false;
+        ret %tmp.17;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_82_45_82_205_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 83; @symbol_functiondef = [setLeft,83,20,27]; @symbol_param<0> = [held,83,28,32]; @symbol_param<0>_type<0> = [Boolean,83,36,43]; ]
+    public
+    function setLeft(held as Boolean) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_83_53_83_73_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 83 55 ]
+        %tmp.1 = lgetv %held;
+        symbol [ held %tmp.1 83 67 71 ];
+        symbol [ _leftHeld ? 83 55 64 ];
+        putv self :_leftHeld %tmp.1;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_83_53_83_73_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 84; @symbol_functiondef = [setRight,84,20,28]; @symbol_param<0> = [held,84,29,33]; @symbol_param<0>_type<0> = [Boolean,84,37,44]; ]
+    public
+    function setRight(held as Boolean) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_84_54_84_75_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 84 56 ]
+        %tmp.1 = lgetv %held;
+        symbol [ held %tmp.1 84 69 73 ];
+        symbol [ _rightHeld ? 84 56 66 ];
+        putv self :_rightHeld %tmp.1;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_84_54_84_75_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 85; @symbol_functiondef = [setThrust,85,20,29]; @symbol_param<0> = [held,85,30,34]; @symbol_param<0>_type<0> = [Boolean,85,38,45]; ]
+    public
+    function setThrust(held as Boolean) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_85_55_85_77_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 85 57 ]
+        %tmp.1 = lgetv %held;
+        symbol [ held %tmp.1 85 71 75 ];
+        symbol [ _thrustHeld ? 85 57 68 ];
+        putv self :_thrustHeld %tmp.1;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_85_55_85_77_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 86; @symbol_functiondef = [tapRotate,86,20,29]; @symbol_param<0> = [dir,86,30,33]; @symbol_param<0>_type<0> = [Number,86,37,43]; ]
+    public
+    function tapRotate(dir as Number) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_53_86_122_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 86 55 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_55_86_120_if_stmt:
+        symbol [ state %tmp.2 86 59 64 ];
+        %tmp.2 = getv ? :state;
+        symbol [ LB_STATE_PLAYING %tmp.4 86 68 84 ];
+        %tmp.4 = getv ? :LB_STATE_PLAYING;
+        %tmp.5 = eq %tmp.2 %tmp.4;
+        bf %tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_55_86_120_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_55_86_120_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_86_86_120_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 86 88 ]
+        symbol [ angle %tmp.6 86 88 93 ];
+        %tmp.6 = getv self :angle;
+        %tmp.7 = lgetv %dir;
+        symbol [ dir %tmp.7 86 97 100 ];
+        %tmp.8 = 5;
+        %tmp.9 = mul %tmp.7 %tmp.8;
+        %tmp.10 = add %tmp.6 %tmp.9;
+        symbol [ angle ? 86 88 93 ];
+        putv self :angle dup %tmp.10;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 86 106 ]
+        %tmp.11 = self;
+        symbol [ clampAngle %tmp.12 86 106 116 ];
+        %tmp.12 = getv function %tmp.11 :clampAngle;
+        invoke %tmp.11 %tmp.12();
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_86_86_120_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_55_86_120_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_55_86_120_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_86_53_86_122_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 87; @symbol_functiondef = [tapThrust,87,20,29]; ]
+    public
+    function tapThrust() as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_40_87_110_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 87 42 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_42_87_108_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_46_87_82_begin:
+        symbol [ state %tmp.2 87 46 51 ];
+        %tmp.2 = getv ? :state;
+        symbol [ LB_STATE_PLAYING %tmp.4 87 55 71 ];
+        %tmp.4 = getv ? :LB_STATE_PLAYING;
+        %tmp.5 = eq %tmp.2 %tmp.4;
+        bf %tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_42_87_108_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_75_87_82_true:
+        symbol [ fuel %tmp.7 87 75 79 ];
+        %tmp.7 = getv ? :fuel;
+        %tmp.8 = 0;
+        %tmp.9 = gt %tmp.7 %tmp.8;
+        push %tmp.9;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_75_87_82_end:
+        %tmp.10 = phi [%tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_46_87_82_begin] [%tmp.9 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_75_87_82_true] [%tmp.10 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_75_87_82_end];
+        bf %tmp.10 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_42_87_108_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_42_87_108_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_85_87_108_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 87 87 ]
+        %tmp.11 = 2;
+        symbol [ _tapThrustTicks ? 87 87 102 ];
+        putv self :_tapThrustTicks %tmp.11;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_85_87_108_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_42_87_108_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_42_87_108_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_87_40_87_110_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 89; @symbol_functiondef = [setupLevel,89,21,31]; @symbol_param<0> = [lvl,89,32,35]; @symbol_param<0>_type<0> = [Number,89,39,45]; ]
+    private
+    function setupLevel(lvl as Number) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_89_55_103_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 90 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_89_55_103_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_89_55_103_4_stop" ]
+        %tier.1 = local;
+        symbol [ tier %tier.1 90 12 16 ];
+        %tmp.1 = lgetv %lvl;
+        symbol [ lvl %tmp.1 90 21 24 ];
+        %tmp.2 = 1;
+        %tmp.3 = sub %tmp.1 %tmp.2;
+        %tmp.4 = 3;
+        %tmp.5 = mod %tmp.3 %tmp.4;
+        %tmp.6 = 1;
+        %tmp.7 = add %tmp.5 %tmp.6;
+        lputv %tier.1 %tmp.7;
+        symbol [ tier %tier.1 90 12 16 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 91 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_begin:
+        %tmp.8 = lgetv %tier.1;
+        symbol [ tier %tmp.8 91 15 19 ];
+        %tmp.9 = 1;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        bf %tmp.10 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_true:
+        %tmp.11 = 120;
+        push %tmp.11;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_begin:
+        %tmp.12 = lgetv %tier.1;
+        symbol [ tier %tmp.12 91 34 38 ];
+        %tmp.13 = 2;
+        %tmp.14 = eq %tmp.12 %tmp.13;
+        bf %tmp.14 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_true:
+        %tmp.15 = 100;
+        push %tmp.15;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_else_false:
+        %tmp.16 = 82;
+        push %tmp.16;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_end:
+        %tmp.17 = phi [%tmp.14 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_begin] [%tmp.15 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_true] [%tmp.16 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_else_false] [%tmp.17 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_34_91_52_end];
+        push %tmp.17;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_end:
+        %tmp.18 = phi [%tmp.10 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_begin] [%tmp.11 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_true] [%tmp.17 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_else_false] [%tmp.18 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_91_15_91_54_end];
+        symbol [ fuel ? 91 8 12 ];
+        putv self :fuel %tmp.18;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 92 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_begin:
+        %tmp.19 = lgetv %tier.1;
+        symbol [ tier %tmp.19 92 19 23 ];
+        %tmp.20 = 1;
+        %tmp.21 = eq %tmp.19 %tmp.20;
+        bf %tmp.21 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_true:
+        %tmp.22 = 2;
+        push %tmp.22;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_begin:
+        %tmp.23 = lgetv %tier.1;
+        symbol [ tier %tmp.23 92 36 40 ];
+        %tmp.24 = 2;
+        %tmp.25 = eq %tmp.23 %tmp.24;
+        bf %tmp.25 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_true:
+        %tmp.26 = 3;
+        push %tmp.26;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_else_false:
+        %tmp.27 = 3;
+        push %tmp.27;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_end:
+        %tmp.28 = phi [%tmp.25 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_begin] [%tmp.26 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_true] [%tmp.27 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_else_false] [%tmp.28 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_36_92_52_end];
+        push %tmp.28;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_end:
+        %tmp.29 = phi [%tmp.21 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_begin] [%tmp.22 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_true] [%tmp.28 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_else_false] [%tmp.29 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_92_19_92_53_end];
+        symbol [ _gravity ? 92 8 16 ];
+        putv self :_gravity %tmp.29;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 93 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_begin:
+        %tmp.30 = lgetv %tier.1;
+        symbol [ tier %tmp.30 93 23 27 ];
+        %tmp.31 = 1;
+        %tmp.32 = eq %tmp.30 %tmp.31;
+        bf %tmp.32 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_true:
+        %tmp.33 = 6;
+        push %tmp.33;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_else_false:
+        %tmp.34 = 6;
+        push %tmp.34;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_end:
+        %tmp.35 = phi [%tmp.32 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_begin] [%tmp.33 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_true] [%tmp.34 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_else_false] [%tmp.35 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_93_23_93_39_end];
+        symbol [ _thrustPower ? 93 8 20 ];
+        putv self :_thrustPower %tmp.35;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 94 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_begin:
+        %tmp.36 = lgetv %tier.1;
+        symbol [ tier %tmp.36 94 20 24 ];
+        %tmp.37 = 1;
+        %tmp.38 = eq %tmp.36 %tmp.37;
+        bf %tmp.38 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_true:
+        %tmp.39 = 1;
+        push %tmp.39;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_begin:
+        %tmp.40 = lgetv %tier.1;
+        symbol [ tier %tmp.40 94 37 41 ];
+        %tmp.41 = 2;
+        %tmp.42 = eq %tmp.40 %tmp.41;
+        bf %tmp.42 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_true:
+        %tmp.43 = 1;
+        push %tmp.43;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_else_false:
+        %tmp.44 = 2;
+        push %tmp.44;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_end:
+        %tmp.45 = phi [%tmp.42 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_begin] [%tmp.43 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_true] [%tmp.44 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_else_false] [%tmp.45 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_37_94_53_end];
+        push %tmp.45;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_end:
+        %tmp.46 = phi [%tmp.38 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_begin] [%tmp.39 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_true] [%tmp.45 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_else_false] [%tmp.46 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_94_20_94_54_end];
+        symbol [ _fuelBurn ? 94 8 17 ];
+        putv self :_fuelBurn %tmp.46;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 95 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_begin:
+        %tmp.47 = lgetv %tier.1;
+        symbol [ tier %tmp.47 95 25 29 ];
+        %tmp.48 = 1;
+        %tmp.49 = eq %tmp.47 %tmp.48;
+        bf %tmp.49 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_true:
+        %tmp.50 = 4;
+        push %tmp.50;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_else_false:
+        %tmp.51 = 5;
+        push %tmp.51;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_end:
+        %tmp.52 = phi [%tmp.49 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_begin] [%tmp.50 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_true] [%tmp.51 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_else_false] [%tmp.52 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_95_25_95_41_end];
+        symbol [ _rotationSpeed ? 95 8 22 ];
+        putv self :_rotationSpeed %tmp.52;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 96 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_begin:
+        %tmp.53 = lgetv %tier.1;
+        symbol [ tier %tmp.53 96 18 22 ];
+        %tmp.54 = 1;
+        %tmp.55 = eq %tmp.53 %tmp.54;
+        bf %tmp.55 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_true:
+        %tmp.56 = 16;
+        push %tmp.56;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_begin:
+        %tmp.57 = lgetv %tier.1;
+        symbol [ tier %tmp.57 96 36 40 ];
+        %tmp.58 = 2;
+        %tmp.59 = eq %tmp.57 %tmp.58;
+        bf %tmp.59 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_true:
+        %tmp.60 = 14;
+        push %tmp.60;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_else_false:
+        %tmp.61 = 12;
+        push %tmp.61;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_end:
+        %tmp.62 = phi [%tmp.59 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_begin] [%tmp.60 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_true] [%tmp.61 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_else_false] [%tmp.62 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_36_96_53_end];
+        push %tmp.62;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_end:
+        %tmp.63 = phi [%tmp.55 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_begin] [%tmp.56 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_true] [%tmp.62 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_else_false] [%tmp.63 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_96_18_96_55_end];
+        symbol [ _safeVy ? 96 8 15 ];
+        putv self :_safeVy %tmp.63;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 97 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_begin:
+        %tmp.64 = lgetv %tier.1;
+        symbol [ tier %tmp.64 97 18 22 ];
+        %tmp.65 = 1;
+        %tmp.66 = eq %tmp.64 %tmp.65;
+        bf %tmp.66 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_true:
+        %tmp.67 = 13;
+        push %tmp.67;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_begin:
+        %tmp.68 = lgetv %tier.1;
+        symbol [ tier %tmp.68 97 36 40 ];
+        %tmp.69 = 2;
+        %tmp.70 = eq %tmp.68 %tmp.69;
+        bf %tmp.70 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_true:
+        %tmp.71 = 11;
+        push %tmp.71;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_else_false:
+        %tmp.72 = 9;
+        push %tmp.72;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_end:
+        %tmp.73 = phi [%tmp.70 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_begin] [%tmp.71 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_true] [%tmp.72 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_else_false] [%tmp.73 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_36_97_53_end];
+        push %tmp.73;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_end:
+        %tmp.74 = phi [%tmp.66 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_begin] [%tmp.67 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_true] [%tmp.73 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_else_false] [%tmp.74 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_97_18_97_54_end];
+        symbol [ _safeVx ? 97 8 15 ];
+        putv self :_safeVx %tmp.74;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 98 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_begin:
+        %tmp.75 = lgetv %tier.1;
+        symbol [ tier %tmp.75 98 21 25 ];
+        %tmp.76 = 1;
+        %tmp.77 = eq %tmp.75 %tmp.76;
+        bf %tmp.77 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_true:
+        %tmp.78 = 14;
+        push %tmp.78;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_begin:
+        %tmp.79 = lgetv %tier.1;
+        symbol [ tier %tmp.79 98 39 43 ];
+        %tmp.80 = 2;
+        %tmp.81 = eq %tmp.79 %tmp.80;
+        bf %tmp.81 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_true:
+        %tmp.82 = 11;
+        push %tmp.82;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_else_false:
+        %tmp.83 = 9;
+        push %tmp.83;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_end:
+        %tmp.84 = phi [%tmp.81 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_begin] [%tmp.82 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_true] [%tmp.83 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_else_false] [%tmp.84 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_39_98_56_end];
+        push %tmp.84;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_end:
+        %tmp.85 = phi [%tmp.77 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_begin] [%tmp.78 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_true] [%tmp.84 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_else_false] [%tmp.85 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_98_21_98_57_end];
+        symbol [ _safeAngle ? 98 8 18 ];
+        putv self :_safeAngle %tmp.85;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 99 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_begin:
+        %tmp.86 = lgetv %tier.1;
+        symbol [ tier %tmp.86 99 20 24 ];
+        %tmp.87 = 1;
+        %tmp.88 = eq %tmp.86 %tmp.87;
+        bf %tmp.88 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_true:
+        %tmp.89 = 1;
+        push %tmp.89;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_begin:
+        %tmp.90 = lgetv %tier.1;
+        symbol [ tier %tmp.90 99 37 41 ];
+        %tmp.91 = 2;
+        %tmp.92 = eq %tmp.90 %tmp.91;
+        bf %tmp.92 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_true:
+        %tmp.93 = 2;
+        push %tmp.93;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_else_false:
+        %tmp.94 = 3;
+        push %tmp.94;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_end:
+        %tmp.95 = phi [%tmp.92 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_begin] [%tmp.93 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_true] [%tmp.94 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_else_false] [%tmp.95 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_37_99_53_end];
+        push %tmp.95;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_end:
+        %tmp.96 = phi [%tmp.88 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_begin] [%tmp.89 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_true] [%tmp.95 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_else_false] [%tmp.96 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_99_20_99_54_end];
+        symbol [ _padBonus ? 99 8 17 ];
+        putv self :_padBonus %tmp.96;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 8 ]
+        %tmp.97 = 0;
+        symbol [ _tick ? 100 8 13 ];
+        putv self :_tick %tmp.97;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 19 ]
+        %tmp.98 = 0;
+        symbol [ _anim ? 100 19 24 ];
+        putv self :_anim %tmp.98;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 30 ]
+        %tmp.99 = false;
+        symbol [ _leftHeld ? 100 30 39 ];
+        putv self :_leftHeld %tmp.99;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 49 ]
+        %tmp.100 = false;
+        symbol [ _rightHeld ? 100 49 59 ];
+        putv self :_rightHeld %tmp.100;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 69 ]
+        %tmp.101 = false;
+        symbol [ _thrustHeld ? 100 69 80 ];
+        putv self :_thrustHeld %tmp.101;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 90 ]
+        %tmp.102 = false;
+        symbol [ _lastThrustHeld ? 100 90 105 ];
+        putv self :_lastThrustHeld %tmp.102;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 115 ]
+        %tmp.103 = 0;
+        symbol [ _tapThrustTicks ? 100 115 130 ];
+        putv self :_tapThrustTicks %tmp.103;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 100 136 ]
+        %tmp.104 = false;
+        symbol [ thrusting ? 100 136 145 ];
+        putv self :thrusting %tmp.104;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 8 ]
+        %tmp.105 = 1950;
+        symbol [ x ? 101 8 9 ];
+        putv self :x %tmp.105;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 18 ]
+        %tmp.106 = 700;
+        symbol [ y ? 101 18 19 ];
+        putv self :y %tmp.106;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 27 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_begin:
+        %tmp.107 = lgetv %tier.1;
+        symbol [ tier %tmp.107 101 33 37 ];
+        %tmp.108 = 1;
+        %tmp.109 = eq %tmp.107 %tmp.108;
+        bf %tmp.109 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_true:
+        %tmp.110 = 4;
+        push %tmp.110;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_begin:
+        %tmp.111 = lgetv %tier.1;
+        symbol [ tier %tmp.111 101 50 54 ];
+        %tmp.112 = 2;
+        %tmp.113 = eq %tmp.111 %tmp.112;
+        bf %tmp.113 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_true:
+        %tmp.114 = -8;
+        push %tmp.114;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_else_false:
+        %tmp.115 = 11;
+        push %tmp.115;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_end:
+        %tmp.116 = phi [%tmp.113 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_begin] [%tmp.114 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_true] [%tmp.115 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_else_false] [%tmp.116 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_50_101_67_end];
+        push %tmp.116;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_end:
+        %tmp.117 = phi [%tmp.109 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_begin] [%tmp.110 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_true] [%tmp.116 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_else_false] [%tmp.117 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_101_33_101_69_end];
+        symbol [ vx ? 101 27 29 ];
+        putv self :vx %tmp.117;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 73 ]
+        %tmp.118 = 0;
+        symbol [ vy ? 101 73 75 ];
+        putv self :vy %tmp.118;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 81 ]
+        %tmp.119 = 0;
+        symbol [ angle ? 101 81 86 ];
+        putv self :angle %tmp.119;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 92 ]
+        %tmp.120 = "";
+        symbol [ crashReason ? 101 92 103 ];
+        putv self :crashReason %tmp.120;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 110 ]
+        %tmp.121 = 0;
+        symbol [ lastFuelBonus ? 101 110 123 ];
+        putv self :lastFuelBonus %tmp.121;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 101 129 ]
+        %tmp.122 = 0;
+        symbol [ lastCleanBonus ? 101 129 143 ];
+        putv self :lastCleanBonus %tmp.122;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 102 8 ]
+        %tmp.123 = self;
+        symbol [ buildTerrain %tmp.124 102 8 20 ];
+        %tmp.124 = getv function %tmp.123 :buildTerrain;
+        %tmp.125 = lgetv %tier.1;
+        symbol [ tier %tmp.125 102 21 25 ];
+        invoke %tmp.123 %tmp.124(%tmp.125);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_89_55_103_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 105; @symbol_functiondef = [buildTerrain,105,21,33]; @symbol_param<0> = [tier,105,34,38]; @symbol_param<0>_type<0> = [Number,105,42,48]; ]
+    private
+    function buildTerrain(tier as Number) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_105_58_116_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 106 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_8_115_8_if_stmt:
+        %tmp.1 = lgetv %tier;
+        symbol [ tier %tmp.1 106 12 16 ];
+        %tmp.2 = 1;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_8_115_8_if_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_8_115_8_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_23_109_8_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 107 12 ]
+        %tmp.4 = 130;
+        symbol [ _padLeft ? 107 12 20 ];
+        putv self :_padLeft %tmp.4;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 107 28 ]
+        %tmp.5 = 260;
+        symbol [ _padRight ? 107 28 37 ];
+        putv self :_padRight %tmp.5;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 107 45 ]
+        %tmp.6 = 320;
+        symbol [ _padY ? 107 45 50 ];
+        putv self :_padY %tmp.6;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 12 ]
+        %tmp.7 = self;
+        symbol [ setPoint %tmp.8 108 12 20 ];
+        %tmp.8 = getv function %tmp.7 :setPoint;
+        %tmp.9 = 0;
+        %tmp.10 = 34;
+        %tmp.11 = 336;
+        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10, %tmp.11);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 34 ]
+        %tmp.12 = self;
+        symbol [ setPoint %tmp.13 108 34 42 ];
+        %tmp.13 = getv function %tmp.12 :setPoint;
+        %tmp.14 = 1;
+        %tmp.15 = 72;
+        %tmp.16 = 330;
+        invoke %tmp.12 %tmp.13(%tmp.14, %tmp.15, %tmp.16);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 56 ]
+        %tmp.17 = self;
+        symbol [ setPoint %tmp.18 108 56 64 ];
+        %tmp.18 = getv function %tmp.17 :setPoint;
+        %tmp.19 = 2;
+        %tmp.20 = 112;
+        %tmp.21 = 338;
+        invoke %tmp.17 %tmp.18(%tmp.19, %tmp.20, %tmp.21);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 79 ]
+        %tmp.22 = self;
+        symbol [ setPoint %tmp.23 108 79 87 ];
+        %tmp.23 = getv function %tmp.22 :setPoint;
+        %tmp.24 = 3;
+        symbol [ _padLeft %tmp.26 108 91 99 ];
+        %tmp.26 = getv ? :_padLeft;
+        symbol [ _padY %tmp.28 108 101 106 ];
+        %tmp.28 = getv ? :_padY;
+        invoke %tmp.22 %tmp.23(%tmp.24, %tmp.26, %tmp.28);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 109 ]
+        %tmp.29 = self;
+        symbol [ setPoint %tmp.30 108 109 117 ];
+        %tmp.30 = getv function %tmp.29 :setPoint;
+        %tmp.31 = 4;
+        symbol [ _padRight %tmp.33 108 121 130 ];
+        %tmp.33 = getv ? :_padRight;
+        symbol [ _padY %tmp.35 108 132 137 ];
+        %tmp.35 = getv ? :_padY;
+        invoke %tmp.29 %tmp.30(%tmp.31, %tmp.33, %tmp.35);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 140 ]
+        %tmp.36 = self;
+        symbol [ setPoint %tmp.37 108 140 148 ];
+        %tmp.37 = getv function %tmp.36 :setPoint;
+        %tmp.38 = 5;
+        %tmp.39 = 286;
+        %tmp.40 = 338;
+        invoke %tmp.36 %tmp.37(%tmp.38, %tmp.39, %tmp.40);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 163 ]
+        %tmp.41 = self;
+        symbol [ setPoint %tmp.42 108 163 171 ];
+        %tmp.42 = getv function %tmp.41 :setPoint;
+        %tmp.43 = 6;
+        %tmp.44 = 316;
+        %tmp.45 = 326;
+        invoke %tmp.41 %tmp.42(%tmp.43, %tmp.44, %tmp.45);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 186 ]
+        %tmp.46 = self;
+        symbol [ setPoint %tmp.47 108 186 194 ];
+        %tmp.47 = getv function %tmp.46 :setPoint;
+        %tmp.48 = 7;
+        %tmp.49 = 344;
+        %tmp.50 = 340;
+        invoke %tmp.46 %tmp.47(%tmp.48, %tmp.49, %tmp.50);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 209 ]
+        %tmp.51 = self;
+        symbol [ setPoint %tmp.52 108 209 217 ];
+        %tmp.52 = getv function %tmp.51 :setPoint;
+        %tmp.53 = 8;
+        %tmp.54 = 360;
+        %tmp.55 = 348;
+        invoke %tmp.51 %tmp.52(%tmp.53, %tmp.54, %tmp.55);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 108 232 ]
+        %tmp.56 = self;
+        symbol [ setPoint %tmp.57 108 232 240 ];
+        %tmp.57 = getv function %tmp.56 :setPoint;
+        %tmp.58 = 9;
+        %tmp.59 = 372;
+        %tmp.60 = 352;
+        invoke %tmp.56 %tmp.57(%tmp.58, %tmp.59, %tmp.60);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_23_109_8_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_8_115_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_8_115_8_if_false:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 109 15 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_15_115_8_if_stmt:
+        %tmp.61 = lgetv %tier;
+        symbol [ tier %tmp.61 109 19 23 ];
+        %tmp.62 = 2;
+        %tmp.63 = eq %tmp.61 %tmp.62;
+        bf %tmp.63 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_15_115_8_if_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_15_115_8_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_30_112_8_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 110 12 ]
+        %tmp.64 = 156;
+        symbol [ _padLeft ? 110 12 20 ];
+        putv self :_padLeft %tmp.64;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 110 28 ]
+        %tmp.65 = 236;
+        symbol [ _padRight ? 110 28 37 ];
+        putv self :_padRight %tmp.65;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 110 45 ]
+        %tmp.66 = 310;
+        symbol [ _padY ? 110 45 50 ];
+        putv self :_padY %tmp.66;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 12 ]
+        %tmp.67 = self;
+        symbol [ setPoint %tmp.68 111 12 20 ];
+        %tmp.68 = getv function %tmp.67 :setPoint;
+        %tmp.69 = 0;
+        %tmp.70 = 30;
+        %tmp.71 = 340;
+        invoke %tmp.67 %tmp.68(%tmp.69, %tmp.70, %tmp.71);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 34 ]
+        %tmp.72 = self;
+        symbol [ setPoint %tmp.73 111 34 42 ];
+        %tmp.73 = getv function %tmp.72 :setPoint;
+        %tmp.74 = 1;
+        %tmp.75 = 64;
+        %tmp.76 = 320;
+        invoke %tmp.72 %tmp.73(%tmp.74, %tmp.75, %tmp.76);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 56 ]
+        %tmp.77 = self;
+        symbol [ setPoint %tmp.78 111 56 64 ];
+        %tmp.78 = getv function %tmp.77 :setPoint;
+        %tmp.79 = 2;
+        %tmp.80 = 104;
+        %tmp.81 = 350;
+        invoke %tmp.77 %tmp.78(%tmp.79, %tmp.80, %tmp.81);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 79 ]
+        %tmp.82 = self;
+        symbol [ setPoint %tmp.83 111 79 87 ];
+        %tmp.83 = getv function %tmp.82 :setPoint;
+        %tmp.84 = 3;
+        %tmp.85 = 136;
+        %tmp.86 = 330;
+        invoke %tmp.82 %tmp.83(%tmp.84, %tmp.85, %tmp.86);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 102 ]
+        %tmp.87 = self;
+        symbol [ setPoint %tmp.88 111 102 110 ];
+        %tmp.88 = getv function %tmp.87 :setPoint;
+        %tmp.89 = 4;
+        symbol [ _padLeft %tmp.91 111 114 122 ];
+        %tmp.91 = getv ? :_padLeft;
+        symbol [ _padY %tmp.93 111 124 129 ];
+        %tmp.93 = getv ? :_padY;
+        invoke %tmp.87 %tmp.88(%tmp.89, %tmp.91, %tmp.93);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 132 ]
+        %tmp.94 = self;
+        symbol [ setPoint %tmp.95 111 132 140 ];
+        %tmp.95 = getv function %tmp.94 :setPoint;
+        %tmp.96 = 5;
+        symbol [ _padRight %tmp.98 111 144 153 ];
+        %tmp.98 = getv ? :_padRight;
+        symbol [ _padY %tmp.100 111 155 160 ];
+        %tmp.100 = getv ? :_padY;
+        invoke %tmp.94 %tmp.95(%tmp.96, %tmp.98, %tmp.100);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 163 ]
+        %tmp.101 = self;
+        symbol [ setPoint %tmp.102 111 163 171 ];
+        %tmp.102 = getv function %tmp.101 :setPoint;
+        %tmp.103 = 6;
+        %tmp.104 = 268;
+        %tmp.105 = 342;
+        invoke %tmp.101 %tmp.102(%tmp.103, %tmp.104, %tmp.105);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 186 ]
+        %tmp.106 = self;
+        symbol [ setPoint %tmp.107 111 186 194 ];
+        %tmp.107 = getv function %tmp.106 :setPoint;
+        %tmp.108 = 7;
+        %tmp.109 = 306;
+        %tmp.110 = 324;
+        invoke %tmp.106 %tmp.107(%tmp.108, %tmp.109, %tmp.110);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 209 ]
+        %tmp.111 = self;
+        symbol [ setPoint %tmp.112 111 209 217 ];
+        %tmp.112 = getv function %tmp.111 :setPoint;
+        %tmp.113 = 8;
+        %tmp.114 = 344;
+        %tmp.115 = 350;
+        invoke %tmp.111 %tmp.112(%tmp.113, %tmp.114, %tmp.115);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 111 232 ]
+        %tmp.116 = self;
+        symbol [ setPoint %tmp.117 111 232 240 ];
+        %tmp.117 = getv function %tmp.116 :setPoint;
+        %tmp.118 = 9;
+        %tmp.119 = 368;
+        %tmp.120 = 344;
+        invoke %tmp.116 %tmp.117(%tmp.118, %tmp.119, %tmp.120);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_30_112_8_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_15_115_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_15_115_8_if_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_112_15_115_8_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 113 12 ]
+        %tmp.121 = 186;
+        symbol [ _padLeft ? 113 12 20 ];
+        putv self :_padLeft %tmp.121;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 113 28 ]
+        %tmp.122 = 244;
+        symbol [ _padRight ? 113 28 37 ];
+        putv self :_padRight %tmp.122;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 113 45 ]
+        %tmp.123 = 300;
+        symbol [ _padY ? 113 45 50 ];
+        putv self :_padY %tmp.123;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 12 ]
+        %tmp.124 = self;
+        symbol [ setPoint %tmp.125 114 12 20 ];
+        %tmp.125 = getv function %tmp.124 :setPoint;
+        %tmp.126 = 0;
+        %tmp.127 = 28;
+        %tmp.128 = 346;
+        invoke %tmp.124 %tmp.125(%tmp.126, %tmp.127, %tmp.128);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 34 ]
+        %tmp.129 = self;
+        symbol [ setPoint %tmp.130 114 34 42 ];
+        %tmp.130 = getv function %tmp.129 :setPoint;
+        %tmp.131 = 1;
+        %tmp.132 = 58;
+        %tmp.133 = 314;
+        invoke %tmp.129 %tmp.130(%tmp.131, %tmp.132, %tmp.133);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 56 ]
+        %tmp.134 = self;
+        symbol [ setPoint %tmp.135 114 56 64 ];
+        %tmp.135 = getv function %tmp.134 :setPoint;
+        %tmp.136 = 2;
+        %tmp.137 = 96;
+        %tmp.138 = 354;
+        invoke %tmp.134 %tmp.135(%tmp.136, %tmp.137, %tmp.138);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 78 ]
+        %tmp.139 = self;
+        symbol [ setPoint %tmp.140 114 78 86 ];
+        %tmp.140 = getv function %tmp.139 :setPoint;
+        %tmp.141 = 3;
+        %tmp.142 = 132;
+        %tmp.143 = 316;
+        invoke %tmp.139 %tmp.140(%tmp.141, %tmp.142, %tmp.143);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 101 ]
+        %tmp.144 = self;
+        symbol [ setPoint %tmp.145 114 101 109 ];
+        %tmp.145 = getv function %tmp.144 :setPoint;
+        %tmp.146 = 4;
+        %tmp.147 = 166;
+        %tmp.148 = 342;
+        invoke %tmp.144 %tmp.145(%tmp.146, %tmp.147, %tmp.148);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 124 ]
+        %tmp.149 = self;
+        symbol [ setPoint %tmp.150 114 124 132 ];
+        %tmp.150 = getv function %tmp.149 :setPoint;
+        %tmp.151 = 5;
+        symbol [ _padLeft %tmp.153 114 136 144 ];
+        %tmp.153 = getv ? :_padLeft;
+        symbol [ _padY %tmp.155 114 146 151 ];
+        %tmp.155 = getv ? :_padY;
+        invoke %tmp.149 %tmp.150(%tmp.151, %tmp.153, %tmp.155);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 154 ]
+        %tmp.156 = self;
+        symbol [ setPoint %tmp.157 114 154 162 ];
+        %tmp.157 = getv function %tmp.156 :setPoint;
+        %tmp.158 = 6;
+        symbol [ _padRight %tmp.160 114 166 175 ];
+        %tmp.160 = getv ? :_padRight;
+        symbol [ _padY %tmp.162 114 177 182 ];
+        %tmp.162 = getv ? :_padY;
+        invoke %tmp.156 %tmp.157(%tmp.158, %tmp.160, %tmp.162);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 185 ]
+        %tmp.163 = self;
+        symbol [ setPoint %tmp.164 114 185 193 ];
+        %tmp.164 = getv function %tmp.163 :setPoint;
+        %tmp.165 = 7;
+        %tmp.166 = 282;
+        %tmp.167 = 352;
+        invoke %tmp.163 %tmp.164(%tmp.165, %tmp.166, %tmp.167);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 208 ]
+        %tmp.168 = self;
+        symbol [ setPoint %tmp.169 114 208 216 ];
+        %tmp.169 = getv function %tmp.168 :setPoint;
+        %tmp.170 = 8;
+        %tmp.171 = 326;
+        %tmp.172 = 318;
+        invoke %tmp.168 %tmp.169(%tmp.170, %tmp.171, %tmp.172);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 114 231 ]
+        %tmp.173 = self;
+        symbol [ setPoint %tmp.174 114 231 239 ];
+        %tmp.174 = getv function %tmp.173 :setPoint;
+        %tmp.175 = 9;
+        %tmp.176 = 370;
+        %tmp.177 = 346;
+        invoke %tmp.173 %tmp.174(%tmp.175, %tmp.176, %tmp.177);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_112_15_115_8_stop:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_109_15_115_8_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_106_8_115_8_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_105_58_116_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 117; @symbol_functiondef = [setPoint,117,21,29]; @symbol_param<0> = [i,117,30,31]; @symbol_param<0>_type<0> = [Number,117,35,41]; @symbol_param<1> = [px,117,43,45]; @symbol_param<1>_type<0> = [Number,117,49,55]; @symbol_param<2> = [py,117,57,59]; @symbol_param<2>_type<0> = [Number,117,63,69]; ]
+    private
+    function setPoint(i as Number, px as Number, py as Number) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_117_79_117_107_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 117 81 ]
+        symbol [ _tx %tmp.1 117 81 84 ];
+        %tmp.1 = getv self :_tx;
+        %tmp.2 = lgetv %px;
+        symbol [ px %tmp.2 117 90 92 ];
+        %tmp.3 = lgetv %i;
+        symbol [ i %tmp.3 117 85 86 ];
+        aputv %tmp.1 %tmp.3 %tmp.2;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 117 94 ]
+        symbol [ _ty %tmp.4 117 94 97 ];
+        %tmp.4 = getv self :_ty;
+        %tmp.5 = lgetv %py;
+        symbol [ py %tmp.5 117 103 105 ];
+        %tmp.6 = lgetv %i;
+        symbol [ i %tmp.6 117 98 99 ];
+        aputv %tmp.4 %tmp.6 %tmp.5;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_117_79_117_107_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 119; @symbol_functiondef = [tick,119,20,24]; @symbol_return<0> = [Number,119,30,36]; ]
+    public
+    function tick() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 120 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_8_120_63_if_stmt:
+        symbol [ state %tmp.2 120 12 17 ];
+        %tmp.2 = getv ? :state;
+        symbol [ LB_STATE_PLAYING %tmp.4 120 21 37 ];
+        %tmp.4 = getv ? :LB_STATE_PLAYING;
+        %tmp.5 = ne %tmp.2 %tmp.4;
+        bf %tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_8_120_63_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_8_120_63_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_39_120_63_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 120 41 ]
+        symbol [ LB_EVENT_NONE %tmp.7 120 48 61 ];
+        %tmp.7 = getv ? :LB_EVENT_NONE;
+        ret %tmp.7;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_39_120_63_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_8_120_63_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_120_8_120_63_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 121 8 ]
+        symbol [ _tick %tmp.8 121 8 13 ];
+        %tmp.8 = getv self :_tick;
+        %tmp.9 = 1;
+        %tmp.10 = add %tmp.8 %tmp.9;
+        symbol [ _tick ? 121 8 13 ];
+        putv self :_tick dup %tmp.10;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 121 20 ]
+        symbol [ _anim %tmp.12 121 29 34 ];
+        %tmp.12 = getv ? :_anim;
+        %tmp.13 = 1;
+        %tmp.14 = add %tmp.12 %tmp.13;
+        %tmp.15 = 1000;
+        %tmp.16 = mod %tmp.14 %tmp.15;
+        symbol [ _anim ? 121 20 25 ];
+        putv self :_anim %tmp.16;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 122 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_8_122_65_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_12_122_26_begin:
+        symbol [ _leftHeld %tmp.18 122 12 21 ];
+        %tmp.18 = getv ? :_leftHeld;
+        bf %tmp.18 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_8_122_65_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_25_122_26_true:
+        symbol [ _rightHeld %tmp.20 122 26 36 ];
+        %tmp.20 = getv ? :_rightHeld;
+        %tmp.21 = not %tmp.20;
+        push %tmp.21;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_25_122_26_end:
+        %tmp.22 = phi [%tmp.18 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_12_122_26_begin] [%tmp.21 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_25_122_26_true] [%tmp.22 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_25_122_26_end];
+        bf %tmp.22 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_8_122_65_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_8_122_65_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_38_122_65_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 122 40 ]
+        symbol [ angle %tmp.23 122 40 45 ];
+        %tmp.23 = getv self :angle;
+        symbol [ _rotationSpeed %tmp.25 122 49 63 ];
+        %tmp.25 = getv ? :_rotationSpeed;
+        %tmp.26 = sub %tmp.23 %tmp.25;
+        symbol [ angle ? 122 40 45 ];
+        putv self :angle dup %tmp.26;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_38_122_65_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_8_122_65_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_122_8_122_65_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 123 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_8_123_65_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_12_123_27_begin:
+        symbol [ _rightHeld %tmp.28 123 12 22 ];
+        %tmp.28 = getv ? :_rightHeld;
+        bf %tmp.28 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_8_123_65_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_26_123_27_true:
+        symbol [ _leftHeld %tmp.30 123 27 36 ];
+        %tmp.30 = getv ? :_leftHeld;
+        %tmp.31 = not %tmp.30;
+        push %tmp.31;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_26_123_27_end:
+        %tmp.32 = phi [%tmp.28 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_12_123_27_begin] [%tmp.31 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_26_123_27_true] [%tmp.32 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_26_123_27_end];
+        bf %tmp.32 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_8_123_65_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_8_123_65_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_38_123_65_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 123 40 ]
+        symbol [ angle %tmp.33 123 40 45 ];
+        %tmp.33 = getv self :angle;
+        symbol [ _rotationSpeed %tmp.35 123 49 63 ];
+        %tmp.35 = getv ? :_rotationSpeed;
+        %tmp.36 = add %tmp.33 %tmp.35;
+        symbol [ angle ? 123 40 45 ];
+        putv self :angle dup %tmp.36;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_38_123_65_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_8_123_65_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_123_8_123_65_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 124 8 ]
+        %tmp.37 = self;
+        symbol [ clampAngle %tmp.38 124 8 18 ];
+        %tmp.38 = getv function %tmp.37 :clampAngle;
+        invoke %tmp.37 %tmp.38();
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 126 8 ]
+        symbol [ vy %tmp.39 126 8 10 ];
+        %tmp.39 = getv self :vy;
+        symbol [ _gravity %tmp.41 126 14 22 ];
+        %tmp.41 = getv ? :_gravity;
+        %tmp.42 = add %tmp.39 %tmp.41;
+        symbol [ vy ? 126 8 10 ];
+        putv self :vy dup %tmp.42;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 127 8 ]
+        %tmp.43 = false;
+        symbol [ thrusting ? 127 8 17 ];
+        putv self :thrusting %tmp.43;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 128 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_stop" ]
+        %event.1 = local;
+        symbol [ event %event.1 128 12 17 ];
+        symbol [ LB_EVENT_NONE %tmp.45 128 20 33 ];
+        %tmp.45 = getv ? :LB_EVENT_NONE;
+        lputv %event.1 %tmp.45;
+        symbol [ event %event.1 128 12 17 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 129 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_stop" ]
+        %applyingThrust.2 = local;
+        symbol [ applyingThrust %applyingThrust.2 129 12 26 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_29_129_62_begin:
+        symbol [ _thrustHeld %tmp.47 129 29 40 ];
+        %tmp.47 = getv ? :_thrustHeld;
+        %tmp.48 = dup %tmp.47;
+        bt %tmp.48 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_44_129_62_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_44_129_62_false:
+        symbol [ _tapThrustTicks %tmp.50 129 44 59 ];
+        %tmp.50 = getv ? :_tapThrustTicks;
+        %tmp.51 = 0;
+        %tmp.52 = gt %tmp.50 %tmp.51;
+        %tmp.53 = or %tmp.47 %tmp.52;
+        push %tmp.53;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_44_129_62_end:
+        %tmp.54 = phi [%tmp.48 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_29_129_62_begin] [%tmp.53 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_44_129_62_false] [%tmp.54 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_129_44_129_62_end];
+        lputv %applyingThrust.2 %tmp.54;
+        symbol [ applyingThrust %applyingThrust.2 129 12 26 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 130 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_8_137_8_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_12_130_37_begin:
+        %tmp.55 = lgetv %applyingThrust.2;
+        symbol [ applyingThrust %tmp.55 130 12 26 ];
+        bf %tmp.55 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_8_137_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_30_130_37_true:
+        symbol [ fuel %tmp.57 130 30 34 ];
+        %tmp.57 = getv ? :fuel;
+        %tmp.58 = 0;
+        %tmp.59 = gt %tmp.57 %tmp.58;
+        push %tmp.59;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_30_130_37_end:
+        %tmp.60 = phi [%tmp.55 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_12_130_37_begin] [%tmp.59 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_30_130_37_true] [%tmp.60 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_30_130_37_end];
+        bf %tmp.60 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_8_137_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_8_137_8_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_40_137_8_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 131 12 ]
+        %tmp.61 = true;
+        symbol [ thrusting ? 131 12 21 ];
+        putv self :thrusting %tmp.61;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 132 12 ]
+        symbol [ fuel %tmp.62 132 12 16 ];
+        %tmp.62 = getv self :fuel;
+        symbol [ _fuelBurn %tmp.64 132 20 29 ];
+        %tmp.64 = getv ? :_fuelBurn;
+        %tmp.65 = sub %tmp.62 %tmp.64;
+        symbol [ fuel ? 132 12 16 ];
+        putv self :fuel dup %tmp.65;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 132 31 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_31_132_57_if_stmt:
+        symbol [ fuel %tmp.67 132 35 39 ];
+        %tmp.67 = getv ? :fuel;
+        %tmp.68 = 0;
+        %tmp.69 = lt %tmp.67 %tmp.68;
+        bf %tmp.69 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_31_132_57_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_31_132_57_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_45_132_57_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 132 47 ]
+        %tmp.70 = 0;
+        symbol [ fuel ? 132 47 51 ];
+        putv self :fuel %tmp.70;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_45_132_57_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_31_132_57_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_132_31_132_57_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 133 12 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_40_137_8_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_40_137_8_stop" ]
+        %absAng.3 = local;
+        symbol [ absAng %absAng.3 133 16 22 ];
+        %tmp.71 = self;
+        symbol [ abs %tmp.72 133 25 28 ];
+        %tmp.72 = getv function %tmp.71 :abs;
+        symbol [ angle %tmp.74 133 29 34 ];
+        %tmp.74 = getv ? :angle;
+        %tmp.75 = invoke %tmp.71 %tmp.72(%tmp.74);
+        lputv %absAng.3 %tmp.75;
+        symbol [ absAng %absAng.3 133 16 22 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 133 37 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_37_133_69_if_stmt:
+        %tmp.76 = lgetv %absAng.3;
+        symbol [ absAng %tmp.76 133 41 47 ];
+        %tmp.77 = 60;
+        %tmp.78 = gt %tmp.76 %tmp.77;
+        bf %tmp.78 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_37_133_69_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_37_133_69_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_54_133_69_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 133 56 ]
+        %tmp.79 = 60;
+        lputv %absAng.3 %tmp.79;
+        symbol [ absAng %absAng.3 133 56 62 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_54_133_69_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_37_133_69_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_133_37_133_69_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 134 12 ]
+        symbol [ vy %tmp.80 134 12 14 ];
+        %tmp.80 = getv self :vy;
+        symbol [ _thrustPower %tmp.82 134 18 30 ];
+        %tmp.82 = getv ? :_thrustPower;
+        %tmp.83 = lgetv %absAng.3;
+        symbol [ absAng %tmp.83 134 35 41 ];
+        symbol [ _thrustPower %tmp.85 134 44 56 ];
+        %tmp.85 = getv ? :_thrustPower;
+        %tmp.86 = mul %tmp.83 %tmp.85;
+        %tmp.87 = 100;
+        %tmp.88 = div %tmp.86 %tmp.87;
+        %tmp.89 = sub %tmp.82 %tmp.88;
+        %tmp.90 = sub %tmp.80 %tmp.89;
+        symbol [ vy ? 134 12 14 ];
+        putv self :vy dup %tmp.90;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 135 12 ]
+        symbol [ vx %tmp.91 135 12 14 ];
+        %tmp.91 = getv self :vx;
+        symbol [ angle %tmp.93 135 19 24 ];
+        %tmp.93 = getv ? :angle;
+        symbol [ _thrustPower %tmp.95 135 27 39 ];
+        %tmp.95 = getv ? :_thrustPower;
+        %tmp.96 = mul %tmp.93 %tmp.95;
+        %tmp.97 = 45;
+        %tmp.98 = div %tmp.96 %tmp.97;
+        %tmp.99 = add %tmp.91 %tmp.98;
+        symbol [ vx ? 135 12 14 ];
+        putv self :vx dup %tmp.99;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 136 12 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_12_136_61_if_stmt:
+        symbol [ _lastThrustHeld %tmp.101 136 17 32 ];
+        %tmp.101 = getv ? :_lastThrustHeld;
+        %tmp.102 = not %tmp.101;
+        bf %tmp.102 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_12_136_61_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_12_136_61_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_34_136_61_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 136 36 ]
+        symbol [ LB_EVENT_THRUST %tmp.104 136 44 59 ];
+        %tmp.104 = getv ? :LB_EVENT_THRUST;
+        lputv %event.1 %tmp.104;
+        symbol [ event %event.1 136 36 41 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_34_136_61_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_12_136_61_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_136_12_136_61_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_40_137_8_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_8_137_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_130_8_137_8_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 138 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_8_138_57_if_stmt:
+        symbol [ _tapThrustTicks %tmp.106 138 12 27 ];
+        %tmp.106 = getv ? :_tapThrustTicks;
+        %tmp.107 = 0;
+        %tmp.108 = gt %tmp.106 %tmp.107;
+        bf %tmp.108 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_8_138_57_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_8_138_57_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_33_138_57_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 138 35 ]
+        symbol [ _tapThrustTicks %tmp.109 138 35 50 ];
+        %tmp.109 = getv self :_tapThrustTicks;
+        %tmp.110 = 1;
+        %tmp.111 = sub %tmp.109 %tmp.110;
+        symbol [ _tapThrustTicks ? 138 35 50 ];
+        putv self :_tapThrustTicks dup %tmp.111;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_33_138_57_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_8_138_57_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_138_8_138_57_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 139 8 ]
+        %tmp.112 = lgetv %applyingThrust.2;
+        symbol [ applyingThrust %tmp.112 139 26 40 ];
+        symbol [ _lastThrustHeld ? 139 8 23 ];
+        putv self :_lastThrustHeld %tmp.112;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 140 8 ]
+        symbol [ x %tmp.113 140 8 9 ];
+        %tmp.113 = getv self :x;
+        symbol [ vx %tmp.115 140 13 15 ];
+        %tmp.115 = getv ? :vx;
+        %tmp.116 = add %tmp.113 %tmp.115;
+        symbol [ x ? 140 8 9 ];
+        putv self :x dup %tmp.116;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 140 17 ]
+        symbol [ y %tmp.117 140 17 18 ];
+        %tmp.117 = getv self :y;
+        symbol [ vy %tmp.119 140 22 24 ];
+        %tmp.119 = getv ? :vy;
+        %tmp.120 = add %tmp.117 %tmp.119;
+        symbol [ y ? 140 17 18 ];
+        putv self :y dup %tmp.120;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 141 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_8_141_119_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_12_141_63_begin:
+        symbol [ x %tmp.122 141 12 13 ];
+        %tmp.122 = getv ? :x;
+        symbol [ LB_SAFE_LEFT %tmp.124 141 16 28 ];
+        %tmp.124 = getv ? :LB_SAFE_LEFT;
+        symbol [ LB_SCALE %tmp.126 141 31 39 ];
+        %tmp.126 = getv ? :LB_SCALE;
+        %tmp.127 = mul %tmp.124 %tmp.126;
+        %tmp.128 = lt %tmp.122 %tmp.127;
+        bt %tmp.128 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_8_141_119_if_true;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_43_141_63_false:
+        symbol [ x %tmp.130 141 43 44 ];
+        %tmp.130 = getv ? :x;
+        symbol [ LB_SAFE_RIGHT %tmp.132 141 47 60 ];
+        %tmp.132 = getv ? :LB_SAFE_RIGHT;
+        symbol [ LB_SCALE %tmp.134 141 63 71 ];
+        %tmp.134 = getv ? :LB_SCALE;
+        %tmp.135 = mul %tmp.132 %tmp.134;
+        %tmp.136 = gt %tmp.130 %tmp.135;
+        push %tmp.136;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_43_141_63_end:
+        %tmp.137 = phi [%tmp.128 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_12_141_63_begin] [%tmp.136 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_43_141_63_false] [%tmp.137 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_43_141_63_end];
+        bf %tmp.137 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_8_141_119_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_8_141_119_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_73_141_119_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 141 75 ]
+        %tmp.138 = self;
+        symbol [ crash %tmp.139 141 75 80 ];
+        %tmp.139 = getv function %tmp.138 :crash;
+        %tmp.140 = "Off course";
+        invoke %tmp.138 %tmp.139(%tmp.140);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 141 96 ]
+        symbol [ LB_EVENT_CRASH %tmp.142 141 103 117 ];
+        %tmp.142 = getv ? :LB_EVENT_CRASH;
+        ret %tmp.142;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_73_141_119_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_8_141_119_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_141_8_141_119_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 142 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_stop" ]
+        %px.4 = local;
+        symbol [ px %px.4 142 12 14 ];
+        symbol [ x %tmp.144 142 17 18 ];
+        %tmp.144 = getv ? :x;
+        symbol [ LB_SCALE %tmp.146 142 21 29 ];
+        %tmp.146 = getv ? :LB_SCALE;
+        %tmp.147 = div %tmp.144 %tmp.146;
+        lputv %px.4 %tmp.147;
+        symbol [ px %px.4 142 12 14 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 143 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_stop" ]
+        %py.5 = local;
+        symbol [ py %py.5 143 12 14 ];
+        symbol [ y %tmp.149 143 17 18 ];
+        %tmp.149 = getv ? :y;
+        symbol [ LB_SCALE %tmp.151 143 21 29 ];
+        %tmp.151 = getv ? :LB_SCALE;
+        %tmp.152 = div %tmp.149 %tmp.151;
+        lputv %py.5 %tmp.152;
+        symbol [ py %py.5 143 12 14 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 144 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_stop" ]
+        %ground.6 = local;
+        symbol [ ground %ground.6 144 12 18 ];
+        %tmp.153 = self;
+        symbol [ terrainYAt %tmp.154 144 21 31 ];
+        %tmp.154 = getv function %tmp.153 :terrainYAt;
+        %tmp.155 = lgetv %px.4;
+        symbol [ px %tmp.155 144 32 34 ];
+        %tmp.156 = invoke %tmp.153 %tmp.154(%tmp.155);
+        lputv %ground.6 %tmp.156;
+        symbol [ ground %ground.6 144 12 18 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 145 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_8_145_70_if_stmt:
+        %tmp.157 = lgetv %py.5;
+        symbol [ py %tmp.157 145 12 14 ];
+        %tmp.158 = 14;
+        %tmp.159 = add %tmp.157 %tmp.158;
+        %tmp.160 = lgetv %ground.6;
+        symbol [ ground %tmp.160 145 23 29 ];
+        %tmp.161 = gte %tmp.159 %tmp.160;
+        bf %tmp.161 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_8_145_70_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_8_145_70_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_31_145_70_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 145 33 ]
+        %tmp.162 = self;
+        symbol [ resolveTouchdown %tmp.163 145 40 56 ];
+        %tmp.163 = getv function %tmp.162 :resolveTouchdown;
+        %tmp.164 = lgetv %px.4;
+        symbol [ px %tmp.164 145 57 59 ];
+        %tmp.165 = lgetv %ground.6;
+        symbol [ ground %tmp.165 145 61 67 ];
+        %tmp.166 = invoke %tmp.162 %tmp.163(%tmp.164, %tmp.165);
+        ret %tmp.166;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_31_145_70_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_8_145_70_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_145_8_145_70_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 146 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_8_146_78_if_stmt:
+        symbol [ y %tmp.168 146 12 13 ];
+        %tmp.168 = getv ? :y;
+        symbol [ LB_SAFE_TOP %tmp.170 146 16 27 ];
+        %tmp.170 = getv ? :LB_SAFE_TOP;
+        symbol [ LB_SCALE %tmp.172 146 30 38 ];
+        %tmp.172 = getv ? :LB_SCALE;
+        %tmp.173 = mul %tmp.170 %tmp.172;
+        %tmp.174 = lt %tmp.168 %tmp.173;
+        bf %tmp.174 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_8_146_78_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_8_146_78_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_40_146_78_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 146 42 ]
+        symbol [ LB_SAFE_TOP %tmp.176 146 46 57 ];
+        %tmp.176 = getv ? :LB_SAFE_TOP;
+        symbol [ LB_SCALE %tmp.178 146 60 68 ];
+        %tmp.178 = getv ? :LB_SCALE;
+        %tmp.179 = mul %tmp.176 %tmp.178;
+        symbol [ y ? 146 42 43 ];
+        putv self :y %tmp.179;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 146 70 ]
+        %tmp.180 = 0;
+        symbol [ vy ? 146 70 72 ];
+        putv self :vy %tmp.180;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_40_146_78_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_8_146_78_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_146_8_146_78_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 147 8 ]
+        %tmp.181 = lgetv %event.1;
+        symbol [ event %tmp.181 147 15 20 ];
+        ret %tmp.181;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_119_37_148_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 150; @symbol_functiondef = [resolveTouchdown,150,21,37]; @symbol_param<0> = [px,150,38,40]; @symbol_param<0>_type<0> = [Number,150,44,50]; @symbol_param<1> = [ground,150,52,58]; @symbol_param<1>_type<0> = [Number,150,62,68]; @symbol_return<0> = [Number,150,73,79]; ]
+    private
+    function resolveTouchdown(px as Number, ground as Number) as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 151 8 ]
+        %tmp.1 = lgetv %ground;
+        symbol [ ground %tmp.1 151 13 19 ];
+        %tmp.2 = 14;
+        %tmp.3 = sub %tmp.1 %tmp.2;
+        symbol [ LB_SCALE %tmp.5 151 28 36 ];
+        %tmp.5 = getv ? :LB_SCALE;
+        %tmp.6 = mul %tmp.3 %tmp.5;
+        symbol [ y ? 151 8 9 ];
+        putv self :y %tmp.6;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 152 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_stop" ]
+        %onPad.1 = local;
+        symbol [ onPad %onPad.1 152 12 17 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_20_152_44_begin:
+        %tmp.7 = lgetv %px;
+        symbol [ px %tmp.7 152 20 22 ];
+        symbol [ _padLeft %tmp.9 152 26 34 ];
+        %tmp.9 = getv ? :_padLeft;
+        %tmp.10 = gte %tmp.7 %tmp.9;
+        %tmp.11 = dup %tmp.10;
+        bf %tmp.11 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_38_152_44_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_38_152_44_true:
+        %tmp.12 = lgetv %px;
+        symbol [ px %tmp.12 152 38 40 ];
+        symbol [ _padRight %tmp.14 152 44 53 ];
+        %tmp.14 = getv ? :_padRight;
+        %tmp.15 = lte %tmp.12 %tmp.14;
+        %tmp.16 = and %tmp.10 %tmp.15;
+        push %tmp.16;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_38_152_44_end:
+        %tmp.17 = phi [%tmp.11 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_20_152_44_begin] [%tmp.16 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_38_152_44_true] [%tmp.17 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_152_38_152_44_end];
+        lputv %onPad.1 %tmp.17;
+        symbol [ onPad %onPad.1 152 12 17 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 153 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_stop" ]
+        %avx.2 = local;
+        symbol [ avx %avx.2 153 12 15 ];
+        %tmp.18 = self;
+        symbol [ abs %tmp.19 153 18 21 ];
+        %tmp.19 = getv function %tmp.18 :abs;
+        symbol [ vx %tmp.21 153 22 24 ];
+        %tmp.21 = getv ? :vx;
+        %tmp.22 = invoke %tmp.18 %tmp.19(%tmp.21);
+        lputv %avx.2 %tmp.22;
+        symbol [ avx %avx.2 153 12 15 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 153 27 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_stop" ]
+        %avy.3 = local;
+        symbol [ avy %avy.3 153 31 34 ];
+        %tmp.23 = self;
+        symbol [ abs %tmp.24 153 37 40 ];
+        %tmp.24 = getv function %tmp.23 :abs;
+        symbol [ vy %tmp.26 153 41 43 ];
+        %tmp.26 = getv ? :vy;
+        %tmp.27 = invoke %tmp.23 %tmp.24(%tmp.26);
+        lputv %avy.3 %tmp.27;
+        symbol [ avy %avy.3 153 31 34 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 153 46 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_stop" ]
+        %aa.4 = local;
+        symbol [ aa %aa.4 153 50 52 ];
+        %tmp.28 = self;
+        symbol [ abs %tmp.29 153 55 58 ];
+        %tmp.29 = getv function %tmp.28 :abs;
+        symbol [ angle %tmp.31 153 59 64 ];
+        %tmp.31 = getv ? :angle;
+        %tmp.32 = invoke %tmp.28 %tmp.29(%tmp.31);
+        lputv %aa.4 %tmp.32;
+        symbol [ aa %aa.4 153 50 52 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 154 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_12_154_63_begin:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_12_154_46_begin:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_12_154_28_begin:
+        %tmp.33 = lgetv %onPad.1;
+        symbol [ onPad %tmp.33 154 12 17 ];
+        bf %tmp.33 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_21_154_28_true:
+        %tmp.34 = lgetv %avy.3;
+        symbol [ avy %tmp.34 154 21 24 ];
+        symbol [ _safeVy %tmp.36 154 28 35 ];
+        %tmp.36 = getv ? :_safeVy;
+        %tmp.37 = lte %tmp.34 %tmp.36;
+        push %tmp.37;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_21_154_28_end:
+        %tmp.38 = phi [%tmp.33 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_12_154_28_begin] [%tmp.37 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_21_154_28_true] [%tmp.38 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_21_154_28_end];
+        bf %tmp.38 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_39_154_46_true:
+        %tmp.39 = lgetv %avx.2;
+        symbol [ avx %tmp.39 154 39 42 ];
+        symbol [ _safeVx %tmp.41 154 46 53 ];
+        %tmp.41 = getv ? :_safeVx;
+        %tmp.42 = lte %tmp.39 %tmp.41;
+        push %tmp.42;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_39_154_46_end:
+        %tmp.43 = phi [%tmp.38 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_12_154_46_begin] [%tmp.42 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_39_154_46_true] [%tmp.43 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_39_154_46_end];
+        bf %tmp.43 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_57_154_63_true:
+        %tmp.44 = lgetv %aa.4;
+        symbol [ aa %tmp.44 154 57 59 ];
+        symbol [ _safeAngle %tmp.46 154 63 73 ];
+        %tmp.46 = getv ? :_safeAngle;
+        %tmp.47 = lte %tmp.44 %tmp.46;
+        push %tmp.47;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_57_154_63_end:
+        %tmp.48 = phi [%tmp.43 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_12_154_63_begin] [%tmp.47 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_57_154_63_true] [%tmp.48 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_57_154_63_end];
+        bf %tmp.48 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_75_156_8_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 12 ]
+        %tmp.49 = self;
+        symbol [ scoreLanding %tmp.50 155 12 24 ];
+        %tmp.50 = getv function %tmp.49 :scoreLanding;
+        %tmp.51 = lgetv %avy.3;
+        symbol [ avy %tmp.51 155 25 28 ];
+        %tmp.52 = lgetv %avx.2;
+        symbol [ avx %tmp.52 155 30 33 ];
+        %tmp.53 = lgetv %aa.4;
+        symbol [ aa %tmp.53 155 35 37 ];
+        invoke %tmp.49 %tmp.50(%tmp.51, %tmp.52, %tmp.53);
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 40 ]
+        symbol [ LB_STATE_SUCCESS %tmp.55 155 48 64 ];
+        %tmp.55 = getv ? :LB_STATE_SUCCESS;
+        symbol [ state ? 155 40 45 ];
+        putv self :state %tmp.55;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 66 ]
+        %tmp.56 = false;
+        symbol [ _leftHeld ? 155 66 75 ];
+        putv self :_leftHeld %tmp.56;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 85 ]
+        %tmp.57 = false;
+        symbol [ _rightHeld ? 155 85 95 ];
+        putv self :_rightHeld %tmp.57;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 105 ]
+        %tmp.58 = false;
+        symbol [ _thrustHeld ? 155 105 116 ];
+        putv self :_thrustHeld %tmp.58;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 126 ]
+        %tmp.59 = 0;
+        symbol [ _tapThrustTicks ? 155 126 141 ];
+        putv self :_tapThrustTicks %tmp.59;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 147 ]
+        %tmp.60 = false;
+        symbol [ thrusting ? 155 147 156 ];
+        putv self :thrusting %tmp.60;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 155 166 ]
+        symbol [ LB_EVENT_SUCCESS %tmp.62 155 173 189 ];
+        %tmp.62 = getv ? :LB_EVENT_SUCCESS;
+        ret %tmp.62;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_75_156_8_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_154_8_156_8_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 157 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_8_160_35_if_stmt:
+        %tmp.63 = lgetv %onPad.1;
+        symbol [ onPad %tmp.63 157 13 18 ];
+        %tmp.64 = not %tmp.63;
+        bf %tmp.64 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_8_160_35_if_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_8_160_35_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_20_157_43_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 157 22 ]
+        %tmp.65 = self;
+        symbol [ crash %tmp.66 157 22 27 ];
+        %tmp.66 = getv function %tmp.65 :crash;
+        %tmp.67 = "Missed pad";
+        invoke %tmp.65 %tmp.66(%tmp.67);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_20_157_43_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_8_160_35_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_8_160_35_if_false:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 158 13 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_13_160_35_if_stmt:
+        %tmp.68 = lgetv %avy.3;
+        symbol [ avy %tmp.68 158 17 20 ];
+        symbol [ _safeVy %tmp.70 158 23 30 ];
+        %tmp.70 = getv ? :_safeVy;
+        %tmp.71 = gt %tmp.68 %tmp.70;
+        bf %tmp.71 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_13_160_35_if_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_13_160_35_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_32_158_53_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 158 34 ]
+        %tmp.72 = self;
+        symbol [ crash %tmp.73 158 34 39 ];
+        %tmp.73 = getv function %tmp.72 :crash;
+        %tmp.74 = "Too fast";
+        invoke %tmp.72 %tmp.73(%tmp.74);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_32_158_53_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_13_160_35_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_13_160_35_if_false:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 159 13 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_13_160_35_if_stmt:
+        %tmp.75 = lgetv %avx.2;
+        symbol [ avx %tmp.75 159 17 20 ];
+        symbol [ _safeVx %tmp.77 159 23 30 ];
+        %tmp.77 = getv ? :_safeVx;
+        %tmp.78 = gt %tmp.75 %tmp.77;
+        bf %tmp.78 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_13_160_35_if_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_13_160_35_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_32_159_55_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 159 34 ]
+        %tmp.79 = self;
+        symbol [ crash %tmp.80 159 34 39 ];
+        %tmp.80 = getv function %tmp.79 :crash;
+        %tmp.81 = "Side drift";
+        invoke %tmp.79 %tmp.80(%tmp.81);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_32_159_55_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_13_160_35_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_13_160_35_if_else_false:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_160_13_160_35_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 160 15 ]
+        %tmp.82 = self;
+        symbol [ crash %tmp.83 160 15 20 ];
+        %tmp.83 = getv function %tmp.82 :crash;
+        %tmp.84 = "Bad angle";
+        invoke %tmp.82 %tmp.83(%tmp.84);
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_160_13_160_35_stop:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_159_13_160_35_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_158_13_160_35_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_157_8_160_35_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 161 8 ]
+        symbol [ LB_EVENT_CRASH %tmp.86 161 15 29 ];
+        %tmp.86 = getv ? :LB_EVENT_CRASH;
+        ret %tmp.86;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_150_80_162_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 164; @symbol_functiondef = [scoreLanding,164,21,33]; @symbol_param<0> = [avy,164,34,37]; @symbol_param<0>_type<0> = [Number,164,41,47]; @symbol_param<1> = [avx,164,49,52]; @symbol_param<1>_type<0> = [Number,164,56,62]; @symbol_param<2> = [aa,164,64,66]; @symbol_param<2>_type<0> = [Number,164,70,76]; ]
+    private
+    function scoreLanding(avy as Number, avx as Number, aa as Number) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_164_86_171_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 165 8 ]
+        symbol [ fuel %tmp.2 165 24 28 ];
+        %tmp.2 = getv ? :fuel;
+        %tmp.3 = 4;
+        %tmp.4 = mul %tmp.2 %tmp.3;
+        symbol [ lastFuelBonus ? 165 8 21 ];
+        putv self :lastFuelBonus %tmp.4;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 166 8 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_164_86_171_4_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_164_86_171_4_stop" ]
+        %smooth.1 = local;
+        symbol [ smooth %smooth.1 166 12 18 ];
+        symbol [ _safeVy %tmp.6 166 22 29 ];
+        %tmp.6 = getv ? :_safeVy;
+        %tmp.7 = lgetv %avy;
+        symbol [ avy %tmp.7 166 32 35 ];
+        %tmp.8 = sub %tmp.6 %tmp.7;
+        symbol [ _safeVx %tmp.10 166 40 47 ];
+        %tmp.10 = getv ? :_safeVx;
+        %tmp.11 = lgetv %avx;
+        symbol [ avx %tmp.11 166 50 53 ];
+        %tmp.12 = sub %tmp.10 %tmp.11;
+        %tmp.13 = add %tmp.8 %tmp.12;
+        symbol [ _safeAngle %tmp.15 166 58 68 ];
+        %tmp.15 = getv ? :_safeAngle;
+        %tmp.16 = lgetv %aa;
+        symbol [ aa %tmp.16 166 71 73 ];
+        %tmp.17 = sub %tmp.15 %tmp.16;
+        %tmp.18 = add %tmp.13 %tmp.17;
+        lputv %smooth.1 %tmp.18;
+        symbol [ smooth %smooth.1 166 12 18 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 167 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_8_167_38_if_stmt:
+        %tmp.19 = lgetv %smooth.1;
+        symbol [ smooth %tmp.19 167 12 18 ];
+        %tmp.20 = 0;
+        %tmp.21 = lt %tmp.19 %tmp.20;
+        bf %tmp.21 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_8_167_38_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_8_167_38_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_24_167_38_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 167 26 ]
+        %tmp.22 = 0;
+        lputv %smooth.1 %tmp.22;
+        symbol [ smooth %smooth.1 167 26 32 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_24_167_38_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_8_167_38_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_167_8_167_38_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 168 8 ]
+        %tmp.23 = lgetv %smooth.1;
+        symbol [ smooth %tmp.23 168 25 31 ];
+        %tmp.24 = 8;
+        %tmp.25 = mul %tmp.23 %tmp.24;
+        symbol [ lastCleanBonus ? 168 8 22 ];
+        putv self :lastCleanBonus %tmp.25;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 169 8 ]
+        symbol [ score %tmp.26 169 8 13 ];
+        %tmp.26 = getv self :score;
+        %tmp.27 = 500;
+        symbol [ _padBonus %tmp.29 169 24 33 ];
+        %tmp.29 = getv ? :_padBonus;
+        %tmp.30 = 250;
+        %tmp.31 = mul %tmp.29 %tmp.30;
+        %tmp.32 = add %tmp.27 %tmp.31;
+        symbol [ lastFuelBonus %tmp.34 169 43 56 ];
+        %tmp.34 = getv ? :lastFuelBonus;
+        %tmp.35 = add %tmp.32 %tmp.34;
+        symbol [ lastCleanBonus %tmp.37 169 59 73 ];
+        %tmp.37 = getv ? :lastCleanBonus;
+        %tmp.38 = add %tmp.35 %tmp.37;
+        %tmp.39 = add %tmp.26 %tmp.38;
+        symbol [ score ? 169 8 13 ];
+        putv self :score dup %tmp.39;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 170 8 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_8_170_92_if_stmt:
+        symbol [ score %tmp.41 170 12 17 ];
+        %tmp.41 = getv ? :score;
+        symbol [ highScore %tmp.43 170 20 29 ];
+        %tmp.43 = getv ? :highScore;
+        %tmp.44 = gt %tmp.41 %tmp.43;
+        bf %tmp.44 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_8_170_92_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_8_170_92_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_31_170_92_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 170 33 ]
+        symbol [ score %tmp.46 170 45 50 ];
+        %tmp.46 = getv ? :score;
+        symbol [ highScore ? 170 33 42 ];
+        putv self :highScore %tmp.46;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 170 52 ]
+        %tmp.47 = true;
+        symbol [ isNewHighScore ? 170 52 66 ];
+        putv self :isNewHighScore %tmp.47;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 170 75 ]
+        %tmp.48 = self;
+        symbol [ saveHighScore %tmp.49 170 75 88 ];
+        %tmp.49 = getv function %tmp.48 :saveHighScore;
+        invoke %tmp.48 %tmp.49();
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_31_170_92_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_8_170_92_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_170_8_170_92_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_164_86_171_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 172; @symbol_functiondef = [crash,172,21,26]; @symbol_param<0> = [reason,172,27,33]; @symbol_param<0>_type<0> = [String,172,37,43]; ]
+    private
+    function crash(reason as String) as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_172_53_172_201_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 55 ]
+        %tmp.1 = lgetv %reason;
+        symbol [ reason %tmp.1 172 69 75 ];
+        symbol [ crashReason ? 172 55 66 ];
+        putv self :crashReason %tmp.1;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 77 ]
+        symbol [ LB_STATE_CRASH %tmp.3 172 85 99 ];
+        %tmp.3 = getv ? :LB_STATE_CRASH;
+        symbol [ state ? 172 77 82 ];
+        putv self :state %tmp.3;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 101 ]
+        %tmp.4 = false;
+        symbol [ _leftHeld ? 172 101 110 ];
+        putv self :_leftHeld %tmp.4;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 120 ]
+        %tmp.5 = false;
+        symbol [ _rightHeld ? 172 120 130 ];
+        putv self :_rightHeld %tmp.5;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 140 ]
+        %tmp.6 = false;
+        symbol [ _thrustHeld ? 172 140 151 ];
+        putv self :_thrustHeld %tmp.6;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 161 ]
+        %tmp.7 = 0;
+        symbol [ _tapThrustTicks ? 172 161 176 ];
+        putv self :_tapThrustTicks %tmp.7;
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 172 182 ]
+        %tmp.8 = false;
+        symbol [ thrusting ? 172 182 191 ];
+        putv self :thrusting %tmp.8;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_172_53_172_201_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 173; @symbol_functiondef = [clampAngle,173,21,31]; ]
+    private
+    function clampAngle() as Void {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_42_173_110_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 173 44 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_44_173_76_if_stmt:
+        symbol [ angle %tmp.2 173 48 53 ];
+        %tmp.2 = getv ? :angle;
+        %tmp.3 = -75;
+        %tmp.4 = lt %tmp.2 %tmp.3;
+        bf %tmp.4 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_44_173_76_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_44_173_76_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_61_173_76_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 173 63 ]
+        %tmp.5 = -75;
+        symbol [ angle ? 173 63 68 ];
+        putv self :angle %tmp.5;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_61_173_76_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_44_173_76_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_44_173_76_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 173 78 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_78_173_108_if_stmt:
+        symbol [ angle %tmp.7 173 82 87 ];
+        %tmp.7 = getv ? :angle;
+        %tmp.8 = 75;
+        %tmp.9 = gt %tmp.7 %tmp.8;
+        bf %tmp.9 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_78_173_108_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_78_173_108_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_94_173_108_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 173 96 ]
+        %tmp.10 = 75;
+        symbol [ angle ? 173 96 101 ];
+        putv self :angle %tmp.10;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_94_173_108_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_78_173_108_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_78_173_108_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_173_42_173_110_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 174; @symbol_functiondef = [abs,174,21,24]; @symbol_param<0> = [v,174,25,26]; @symbol_param<0>_type<0> = [Number,174,30,36]; @symbol_return<0> = [Number,174,41,47]; ]
+    private
+    function abs(v as Number) as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_48_174_73_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 174 50 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_begin:
+        %tmp.1 = lgetv %v;
+        symbol [ v %tmp.1 174 57 58 ];
+        %tmp.2 = 0;
+        %tmp.3 = lt %tmp.1 %tmp.2;
+        bf %tmp.3 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_else_false;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_true:
+        %tmp.4 = lgetv %v;
+        symbol [ v %tmp.4 174 66 67 ];
+        %tmp.5 = sub 0 %tmp.4;
+        push %tmp.5;
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_else_false:
+        %tmp.6 = lgetv %v;
+        symbol [ v %tmp.6 174 70 71 ];
+        push %tmp.6;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_end:
+        %tmp.7 = phi [%tmp.3 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_begin] [%tmp.5 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_true] [%tmp.6 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_else_false] [%tmp.7 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_57_174_70_end];
+        ret %tmp.7;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_174_48_174_73_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 176; @symbol_functiondef = [terrainYAt,176,20,30]; @symbol_param<0> = [px,176,31,33]; @symbol_param<0>_type<0> = [Number,176,37,43]; @symbol_return<0> = [Number,176,48,54]; ]
+    public
+    function terrainYAt(px as Number) as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_176_55_184_4_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 177 8 ]
+        for @_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_test @_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_incr @_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_init:
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_begin" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_end" ]
+        %i.1 = local;
+        symbol [ i %i.1 177 17 18 ];
+        %tmp.1 = 0;
+        lputv %i.1 %tmp.1;
+        symbol [ i %i.1 177 17 18 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_test:
+        %tmp.2 = lgetv %i.1;
+        symbol [ i %tmp.2 177 24 25 ];
+        symbol [ LB_POINT_COUNT %tmp.4 177 28 42 ];
+        %tmp.4 = getv ? :LB_POINT_COUNT;
+        %tmp.5 = 1;
+        %tmp.6 = sub %tmp.4 %tmp.5;
+        %tmp.7 = lt %tmp.2 %tmp.6;
+        bf %tmp.7 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_begin:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_53_182_8_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 178 12 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_12_181_12_if_stmt:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_16_178_47_begin:
+        %tmp.8 = lgetv %px;
+        symbol [ px %tmp.8 178 16 18 ];
+        symbol [ _tx %tmp.10 178 22 25 ];
+        %tmp.10 = getv ? :_tx;
+        %tmp.11 = lgetv %i.1;
+        symbol [ i %tmp.11 178 26 27 ];
+        %tmp.12 = agetv %tmp.10 %tmp.11;
+        %tmp.13 = gte %tmp.8 %tmp.12;
+        bf %tmp.13 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_12_181_12_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_32_178_47_true:
+        %tmp.14 = lgetv %px;
+        symbol [ px %tmp.14 178 32 34 ];
+        symbol [ _tx %tmp.16 178 38 41 ];
+        %tmp.16 = getv ? :_tx;
+        %tmp.17 = lgetv %i.1;
+        symbol [ i %tmp.17 178 42 43 ];
+        %tmp.18 = 1;
+        %tmp.19 = add %tmp.17 %tmp.18;
+        %tmp.20 = agetv %tmp.16 %tmp.19;
+        %tmp.21 = lte %tmp.14 %tmp.20;
+        push %tmp.21;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_32_178_47_end:
+        %tmp.22 = phi [%tmp.13 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_16_178_47_begin] [%tmp.21 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_32_178_47_true] [%tmp.22 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_32_178_47_end];
+        bf %tmp.22 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_12_181_12_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_12_181_12_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_50_181_12_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 179 16 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_50_181_12_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_50_181_12_stop" ]
+        %dx.2 = local;
+        symbol [ dx %dx.2 179 20 22 ];
+        symbol [ _tx %tmp.24 179 25 28 ];
+        %tmp.24 = getv ? :_tx;
+        %tmp.25 = lgetv %i.1;
+        symbol [ i %tmp.25 179 29 30 ];
+        %tmp.26 = 1;
+        %tmp.27 = add %tmp.25 %tmp.26;
+        %tmp.28 = agetv %tmp.24 %tmp.27;
+        symbol [ _tx %tmp.30 179 38 41 ];
+        %tmp.30 = getv ? :_tx;
+        %tmp.31 = lgetv %i.1;
+        symbol [ i %tmp.31 179 42 43 ];
+        %tmp.32 = agetv %tmp.30 %tmp.31;
+        %tmp.33 = sub %tmp.28 %tmp.32;
+        lputv %dx.2 %tmp.33;
+        symbol [ dx %dx.2 179 20 22 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 179 46 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_46_179_76_if_stmt:
+        %tmp.34 = lgetv %dx.2;
+        symbol [ dx %tmp.34 179 50 52 ];
+        %tmp.35 = 0;
+        %tmp.36 = eq %tmp.34 %tmp.35;
+        bf %tmp.36 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_46_179_76_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_46_179_76_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_59_179_76_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 179 61 ]
+        symbol [ _ty %tmp.38 179 68 71 ];
+        %tmp.38 = getv ? :_ty;
+        %tmp.39 = lgetv %i.1;
+        symbol [ i %tmp.39 179 72 73 ];
+        %tmp.40 = agetv %tmp.38 %tmp.39;
+        ret %tmp.40;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_59_179_76_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_46_179_76_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_179_46_179_76_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 180 16 ]
+        symbol [ _ty %tmp.42 180 23 26 ];
+        %tmp.42 = getv ? :_ty;
+        %tmp.43 = lgetv %i.1;
+        symbol [ i %tmp.43 180 27 28 ];
+        %tmp.44 = agetv %tmp.42 %tmp.43;
+        %tmp.45 = lgetv %px;
+        symbol [ px %tmp.45 180 35 37 ];
+        symbol [ _tx %tmp.47 180 40 43 ];
+        %tmp.47 = getv ? :_tx;
+        %tmp.48 = lgetv %i.1;
+        symbol [ i %tmp.48 180 44 45 ];
+        %tmp.49 = agetv %tmp.47 %tmp.48;
+        %tmp.50 = sub %tmp.45 %tmp.49;
+        symbol [ _ty %tmp.52 180 51 54 ];
+        %tmp.52 = getv ? :_ty;
+        %tmp.53 = lgetv %i.1;
+        symbol [ i %tmp.53 180 55 56 ];
+        %tmp.54 = 1;
+        %tmp.55 = add %tmp.53 %tmp.54;
+        %tmp.56 = agetv %tmp.52 %tmp.55;
+        symbol [ _ty %tmp.58 180 64 67 ];
+        %tmp.58 = getv ? :_ty;
+        %tmp.59 = lgetv %i.1;
+        symbol [ i %tmp.59 180 68 69 ];
+        %tmp.60 = agetv %tmp.58 %tmp.59;
+        %tmp.61 = sub %tmp.56 %tmp.60;
+        %tmp.62 = mul %tmp.50 %tmp.61;
+        %tmp.63 = lgetv %dx.2;
+        symbol [ dx %tmp.63 180 75 77 ];
+        %tmp.64 = div %tmp.62 %tmp.63;
+        %tmp.65 = add %tmp.44 %tmp.64;
+        ret %tmp.65;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_50_181_12_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_12_181_12_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_178_12_181_12_if_end:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_53_182_8_stop:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_incr:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 177 ]
+        %tmp.68 = lgetv %i.1;
+        symbol [ i %tmp.68 177 48 49 ];
+        %tmp.69 = add %tmp.68 1;
+        lputv %i.1 %tmp.69;
+        symbol [ i %i.1 177 48 49 ];
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_test;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_177_8_182_8_for_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 183 8 ]
+        symbol [ _ty %tmp.71 183 15 18 ];
+        %tmp.71 = getv ? :_ty;
+        symbol [ LB_POINT_COUNT %tmp.73 183 19 33 ];
+        %tmp.73 = getv ? :LB_POINT_COUNT;
+        %tmp.74 = 1;
+        %tmp.75 = sub %tmp.73 %tmp.74;
+        %tmp.76 = agetv %tmp.71 %tmp.75;
+        ret %tmp.76;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_176_55_184_4_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 186; @symbol_functiondef = [altitude,186,20,28]; @symbol_return<0> = [Number,186,34,40]; ]
+    public
+    function altitude() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_41_186_145_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 186 43 ]
+        [ "_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_41_186_145_start" "_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_41_186_145_stop" ]
+        %alt.1 = local;
+        symbol [ alt %alt.1 186 47 50 ];
+        %tmp.1 = self;
+        symbol [ terrainYAt %tmp.2 186 54 64 ];
+        %tmp.2 = getv function %tmp.1 :terrainYAt;
+        symbol [ x %tmp.4 186 65 66 ];
+        %tmp.4 = getv ? :x;
+        symbol [ LB_SCALE %tmp.6 186 69 77 ];
+        %tmp.6 = getv ? :LB_SCALE;
+        %tmp.7 = div %tmp.4 %tmp.6;
+        %tmp.8 = invoke %tmp.1 %tmp.2(%tmp.7);
+        symbol [ LB_SCALE %tmp.10 186 81 89 ];
+        %tmp.10 = getv ? :LB_SCALE;
+        %tmp.11 = mul %tmp.8 %tmp.10;
+        symbol [ y %tmp.13 186 92 93 ];
+        %tmp.13 = getv ? :y;
+        %tmp.14 = sub %tmp.11 %tmp.13;
+        symbol [ LB_SCALE %tmp.16 186 97 105 ];
+        %tmp.16 = getv ? :LB_SCALE;
+        %tmp.17 = div %tmp.14 %tmp.16;
+        lputv %alt.1 %tmp.17;
+        symbol [ alt %alt.1 186 47 50 ];
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 186 107 ]
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_107_186_131_if_stmt:
+        %tmp.18 = lgetv %alt.1;
+        symbol [ alt %tmp.18 186 111 114 ];
+        %tmp.19 = 0;
+        %tmp.20 = lt %tmp.18 %tmp.19;
+        bf %tmp.20 @_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_107_186_131_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_107_186_131_if_true:
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_120_186_131_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 186 122 ]
+        %tmp.21 = 0;
+        lputv %alt.1 %tmp.21;
+        symbol [ alt %alt.1 186 122 125 ];
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_120_186_131_stop:
+        goto @_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_107_186_131_if_end;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_107_186_131_if_end:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 186 133 ]
+        %tmp.22 = lgetv %alt.1;
+        symbol [ alt %tmp.22 186 140 143 ];
+        ret %tmp.22;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_186_41_186_145_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 187; @symbol_functiondef = [verticalSpeed,187,20,33]; @symbol_return<0> = [Number,187,39,45]; ]
+    public
+    function verticalSpeed() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_187_46_187_59_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 187 48 ]
+        symbol [ vy %tmp.2 187 55 57 ];
+        %tmp.2 = getv ? :vy;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_187_46_187_59_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 188; @symbol_functiondef = [horizontalSpeed,188,20,35]; @symbol_return<0> = [Number,188,41,47]; ]
+    public
+    function horizontalSpeed() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_188_48_188_61_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 188 50 ]
+        symbol [ vx %tmp.2 188 57 59 ];
+        %tmp.2 = getv ? :vx;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_188_48_188_61_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 189; @symbol_functiondef = [tickPeriod,189,20,30]; @symbol_return<0> = [Number,189,36,42]; ]
+    public
+    function tickPeriod() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_189_43_189_64_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 189 45 ]
+        symbol [ LB_TICK_MS %tmp.2 189 52 62 ];
+        %tmp.2 = getv ? :LB_TICK_MS;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_189_43_189_64_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 190; @symbol_functiondef = [animFrame,190,20,29]; @symbol_return<0> = [Number,190,35,41]; ]
+    public
+    function animFrame() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_190_42_190_58_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 190 44 ]
+        symbol [ _anim %tmp.2 190 51 56 ];
+        %tmp.2 = getv ? :_anim;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_190_42_190_58_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 191; @symbol_functiondef = [pointX,191,20,26]; @symbol_param<0> = [i,191,27,28]; @symbol_param<0>_type<0> = [Number,191,32,38]; @symbol_return<0> = [Number,191,43,49]; ]
+    public
+    function pointX(i as Number) as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_191_50_191_67_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 191 52 ]
+        symbol [ _tx %tmp.2 191 59 62 ];
+        %tmp.2 = getv ? :_tx;
+        %tmp.3 = lgetv %i;
+        symbol [ i %tmp.3 191 63 64 ];
+        %tmp.4 = agetv %tmp.2 %tmp.3;
+        ret %tmp.4;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_191_50_191_67_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 192; @symbol_functiondef = [pointY,192,20,26]; @symbol_param<0> = [i,192,27,28]; @symbol_param<0>_type<0> = [Number,192,32,38]; @symbol_return<0> = [Number,192,43,49]; ]
+    public
+    function pointY(i as Number) as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_192_50_192_67_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 192 52 ]
+        symbol [ _ty %tmp.2 192 59 62 ];
+        %tmp.2 = getv ? :_ty;
+        %tmp.3 = lgetv %i;
+        symbol [ i %tmp.3 192 63 64 ];
+        %tmp.4 = agetv %tmp.2 %tmp.3;
+        ret %tmp.4;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_192_50_192_67_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 193; @symbol_functiondef = [pointCount,193,20,30]; @symbol_return<0> = [Number,193,36,42]; ]
+    public
+    function pointCount() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_193_43_193_68_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 193 45 ]
+        symbol [ LB_POINT_COUNT %tmp.2 193 52 66 ];
+        %tmp.2 = getv ? :LB_POINT_COUNT;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_193_43_193_68_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 194; @symbol_functiondef = [padLeft,194,20,27]; @symbol_return<0> = [Number,194,33,39]; ]
+    public
+    function padLeft() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_194_40_194_59_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 194 42 ]
+        symbol [ _padLeft %tmp.2 194 49 57 ];
+        %tmp.2 = getv ? :_padLeft;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_194_40_194_59_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 195; @symbol_functiondef = [padRight,195,20,28]; @symbol_return<0> = [Number,195,34,40]; ]
+    public
+    function padRight() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_195_41_195_61_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 195 43 ]
+        symbol [ _padRight %tmp.2 195 50 59 ];
+        %tmp.2 = getv ? :_padRight;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_195_41_195_61_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 196; @symbol_functiondef = [padY,196,20,24]; @symbol_return<0> = [Number,196,30,36]; ]
+    public
+    function padY() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_196_37_196_53_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 196 39 ]
+        symbol [ _padY %tmp.2 196 46 51 ];
+        %tmp.2 = getv ? :_padY;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_196_37_196_53_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 197; @symbol_functiondef = [safeVy,197,20,26]; @symbol_return<0> = [Number,197,32,38]; ]
+    public
+    function safeVy() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_197_39_197_57_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 197 41 ]
+        symbol [ _safeVy %tmp.2 197 48 55 ];
+        %tmp.2 = getv ? :_safeVy;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_197_39_197_57_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 198; @symbol_functiondef = [safeVx,198,20,26]; @symbol_return<0> = [Number,198,32,38]; ]
+    public
+    function safeVx() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_198_39_198_57_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 198 41 ]
+        symbol [ _safeVx %tmp.2 198 48 55 ];
+        %tmp.2 = getv ? :_safeVx;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_198_39_198_57_stop:
+    }
+    [ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 199; @symbol_functiondef = [safeAngle,199,20,29]; @symbol_return<0> = [Number,199,35,41]; ]
+    public
+    function safeAngle() as Number {
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_199_42_199_63_start:
+[ "/root/garmin-land-bereshit/source/LandBereshitGame.mc" 199 44 ]
+        symbol [ _safeAngle %tmp.2 199 51 61 ];
+        %tmp.2 = getv ? :_safeAngle;
+        ret %tmp.2;
+_root_garmin_land_bereshit_source_LandBereshitGame_mc_199_42_199_63_stop:
+    }
+}
+[ @file = "/root/garmin-land-bereshit/source/LandBereshitGame.mc"; @line = 1; ]
+<init> {
+}
