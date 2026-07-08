@@ -6,8 +6,8 @@
         <entry filename="/root/garmin-land-bereshit/bin/gen/006-B4432-00/source/Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435472" symbol="&lt;init&gt;"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitDelegate.mc" id="3" lineNum="4" parent="globals/LandBereshitDelegate" pc="268435492" symbol="&lt;init&gt;"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitView.mc" id="4" lineNum="22" parent="globals/LandBereshitView" pc="268435504" symbol="&lt;init&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="5" lineNum="50" parent="globals/LandBereshitGame" pc="268435516" symbol="&lt;init&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="5" lineNum="51" parent="globals/LandBereshitGame" pc="268435526" symbol="&lt;init&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="5" lineNum="51" parent="globals/LandBereshitGame" pc="268435516" symbol="&lt;init&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="5" lineNum="52" parent="globals/LandBereshitGame" pc="268435526" symbol="&lt;init&gt;"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitApp.mc" id="6" lineNum="8" parent="globals/LandBereshitApp" pc="268435537" symbol="getInitialView"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitApp.mc" id="6" lineNum="9" parent="globals/LandBereshitApp" pc="268435540" symbol="getInitialView"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitApp.mc" id="6" lineNum="10" parent="globals/LandBereshitApp" pc="268435560" symbol="getInitialView"/>
@@ -287,330 +287,348 @@
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitView.mc" id="32" lineNum="52" parent="globals/LandBereshitView" pc="268440307" symbol="onUpdate"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitView.mc" id="32" lineNum="53" parent="globals/LandBereshitView" pc="268440321" symbol="onUpdate"/>
         <entry filename="/root/garmin-land-bereshit/source/LandBereshitView.mc" id="32" lineNum="53" parent="globals/LandBereshitView" pc="268440337" symbol="onUpdate"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="176" parent="globals/LandBereshitGame" pc="268440352" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="177" parent="globals/LandBereshitGame" pc="268440355" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="178" parent="globals/LandBereshitGame" pc="268440366" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="179" parent="globals/LandBereshitGame" pc="268440397" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="179" parent="globals/LandBereshitGame" pc="268440419" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="179" parent="globals/LandBereshitGame" pc="268440426" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="180" parent="globals/LandBereshitGame" pc="268440438" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="183" parent="globals/LandBereshitGame" pc="268440496" symbol="terrainYAt"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="34" lineNum="87" parent="globals/LandBereshitGame" pc="268440505" symbol="tapThrust"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="34" lineNum="87" parent="globals/LandBereshitGame" pc="268440507" symbol="tapThrust"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="34" lineNum="87" parent="globals/LandBereshitGame" pc="268440528" symbol="tapThrust"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440541" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440543" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440552" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440561" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440569" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440577" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440585" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="172" parent="globals/LandBereshitGame" pc="268440593" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="86" parent="globals/LandBereshitGame" pc="268440602" symbol="tapRotate"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="86" parent="globals/LandBereshitGame" pc="268440604" symbol="tapRotate"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="86" parent="globals/LandBereshitGame" pc="268440615" symbol="tapRotate"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="86" parent="globals/LandBereshitGame" pc="268440633" symbol="tapRotate"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="37" lineNum="196" parent="globals/LandBereshitGame" pc="268440644" symbol="padY"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="37" lineNum="196" parent="globals/LandBereshitGame" pc="268440646" symbol="padY"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="38" lineNum="188" parent="globals/LandBereshitGame" pc="268440652" symbol="horizontalSpeed"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="38" lineNum="188" parent="globals/LandBereshitGame" pc="268440654" symbol="horizontalSpeed"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="39" lineNum="72" parent="globals/LandBereshitGame" pc="268440660" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="39" lineNum="72" parent="globals/LandBereshitGame" pc="268440663" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="39" lineNum="72" parent="globals/LandBereshitGame" pc="268440692" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="150" parent="globals/LandBereshitGame" pc="268440709" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="151" parent="globals/LandBereshitGame" pc="268440712" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="152" parent="globals/LandBereshitGame" pc="268440727" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="153" parent="globals/LandBereshitGame" pc="268440751" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="153" parent="globals/LandBereshitGame" pc="268440766" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="153" parent="globals/LandBereshitGame" pc="268440781" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="154" parent="globals/LandBereshitGame" pc="268440796" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440834" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440849" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440858" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440866" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440874" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440882" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440890" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="155" parent="globals/LandBereshitGame" pc="268440898" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="157" parent="globals/LandBereshitGame" pc="268440904" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="157" parent="globals/LandBereshitGame" pc="268440910" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="158" parent="globals/LandBereshitGame" pc="268440927" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="158" parent="globals/LandBereshitGame" pc="268440938" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="159" parent="globals/LandBereshitGame" pc="268440955" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="159" parent="globals/LandBereshitGame" pc="268440966" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="160" parent="globals/LandBereshitGame" pc="268440983" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="161" parent="globals/LandBereshitGame" pc="268440997" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="71" parent="globals/LandBereshitGame" pc="268441000" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="71" parent="globals/LandBereshitGame" pc="268441003" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="71" parent="globals/LandBereshitGame" pc="268441022" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="71" parent="globals/LandBereshitGame" pc="268441037" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="42" lineNum="191" parent="globals/LandBereshitGame" pc="268441050" symbol="pointX"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="42" lineNum="191" parent="globals/LandBereshitGame" pc="268441052" symbol="pointX"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="43" lineNum="192" parent="globals/LandBereshitGame" pc="268441061" symbol="pointY"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="43" lineNum="192" parent="globals/LandBereshitGame" pc="268441063" symbol="pointY"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="164" parent="globals/LandBereshitGame" pc="268441072" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="165" parent="globals/LandBereshitGame" pc="268441075" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="166" parent="globals/LandBereshitGame" pc="268441090" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="167" parent="globals/LandBereshitGame" pc="268441118" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="167" parent="globals/LandBereshitGame" pc="268441125" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="168" parent="globals/LandBereshitGame" pc="268441131" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="169" parent="globals/LandBereshitGame" pc="268441143" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="170" parent="globals/LandBereshitGame" pc="268441181" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="170" parent="globals/LandBereshitGame" pc="268441195" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="170" parent="globals/LandBereshitGame" pc="268441207" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="170" parent="globals/LandBereshitGame" pc="268441215" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="45" lineNum="199" parent="globals/LandBereshitGame" pc="268441226" symbol="safeAngle"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="45" lineNum="199" parent="globals/LandBereshitGame" pc="268441228" symbol="safeAngle"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="119" parent="globals/LandBereshitGame" pc="268441234" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="120" parent="globals/LandBereshitGame" pc="268441237" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="120" parent="globals/LandBereshitGame" pc="268441248" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="121" parent="globals/LandBereshitGame" pc="268441253" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="121" parent="globals/LandBereshitGame" pc="268441268" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="122" parent="globals/LandBereshitGame" pc="268441287" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="122" parent="globals/LandBereshitGame" pc="268441304" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="123" parent="globals/LandBereshitGame" pc="268441325" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="123" parent="globals/LandBereshitGame" pc="268441342" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="124" parent="globals/LandBereshitGame" pc="268441363" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="126" parent="globals/LandBereshitGame" pc="268441370" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="127" parent="globals/LandBereshitGame" pc="268441388" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="128" parent="globals/LandBereshitGame" pc="268441396" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="129" parent="globals/LandBereshitGame" pc="268441399" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="130" parent="globals/LandBereshitGame" pc="268441419" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="131" parent="globals/LandBereshitGame" pc="268441434" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="132" parent="globals/LandBereshitGame" pc="268441442" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="132" parent="globals/LandBereshitGame" pc="268441460" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="132" parent="globals/LandBereshitGame" pc="268441470" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="133" parent="globals/LandBereshitGame" pc="268441481" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="133" parent="globals/LandBereshitGame" pc="268441496" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="133" parent="globals/LandBereshitGame" pc="268441504" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="134" parent="globals/LandBereshitGame" pc="268441511" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="135" parent="globals/LandBereshitGame" pc="268441541" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="136" parent="globals/LandBereshitGame" pc="268441568" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="136" parent="globals/LandBereshitGame" pc="268441577" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="138" parent="globals/LandBereshitGame" pc="268441587" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="138" parent="globals/LandBereshitGame" pc="268441597" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="139" parent="globals/LandBereshitGame" pc="268441615" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="140" parent="globals/LandBereshitGame" pc="268441624" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="140" parent="globals/LandBereshitGame" pc="268441642" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="141" parent="globals/LandBereshitGame" pc="268441660" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="141" parent="globals/LandBereshitGame" pc="268441684" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="141" parent="globals/LandBereshitGame" pc="268441698" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="142" parent="globals/LandBereshitGame" pc="268441704" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="143" parent="globals/LandBereshitGame" pc="268441714" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="144" parent="globals/LandBereshitGame" pc="268441724" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="145" parent="globals/LandBereshitGame" pc="268441736" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="145" parent="globals/LandBereshitGame" pc="268441747" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="146" parent="globals/LandBereshitGame" pc="268441763" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="146" parent="globals/LandBereshitGame" pc="268441775" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="146" parent="globals/LandBereshitGame" pc="268441785" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="147" parent="globals/LandBereshitGame" pc="268441796" symbol="tick"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="47" lineNum="193" parent="globals/LandBereshitGame" pc="268441799" symbol="pointCount"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="47" lineNum="193" parent="globals/LandBereshitGame" pc="268441801" symbol="pointCount"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="89" parent="globals/LandBereshitGame" pc="268441804" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="90" parent="globals/LandBereshitGame" pc="268441807" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="91" parent="globals/LandBereshitGame" pc="268441820" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="92" parent="globals/LandBereshitGame" pc="268441855" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="93" parent="globals/LandBereshitGame" pc="268441890" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="94" parent="globals/LandBereshitGame" pc="268441912" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="95" parent="globals/LandBereshitGame" pc="268441947" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="96" parent="globals/LandBereshitGame" pc="268441969" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="97" parent="globals/LandBereshitGame" pc="268442004" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="98" parent="globals/LandBereshitGame" pc="268442039" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="99" parent="globals/LandBereshitGame" pc="268442074" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442109" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442117" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442125" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442133" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442141" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442149" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442157" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442165" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442173" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442183" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442193" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442228" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442236" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442244" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442256" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442264" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442272" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="105" parent="globals/LandBereshitGame" pc="268442284" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="106" parent="globals/LandBereshitGame" pc="268442286" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="107" parent="globals/LandBereshitGame" pc="268442294" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="107" parent="globals/LandBereshitGame" pc="268442304" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="107" parent="globals/LandBereshitGame" pc="268442314" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442324" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442339" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442355" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442371" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442392" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442413" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442430" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442447" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442464" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442481" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442501" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="110" parent="globals/LandBereshitGame" pc="268442509" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="110" parent="globals/LandBereshitGame" pc="268442519" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="110" parent="globals/LandBereshitGame" pc="268442529" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442539" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442554" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442570" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442586" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442603" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442624" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442645" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442662" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442679" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442696" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="113" parent="globals/LandBereshitGame" pc="268442716" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="113" parent="globals/LandBereshitGame" pc="268442726" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="113" parent="globals/LandBereshitGame" pc="268442736" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442746" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442761" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442777" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442793" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442810" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442827" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442848" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442869" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442886" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442903" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="186" parent="globals/LandBereshitGame" pc="268442921" symbol="altitude"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="186" parent="globals/LandBereshitGame" pc="268442924" symbol="altitude"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="186" parent="globals/LandBereshitGame" pc="268442954" symbol="altitude"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="186" parent="globals/LandBereshitGame" pc="268442961" symbol="altitude"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="186" parent="globals/LandBereshitGame" pc="268442967" symbol="altitude"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="74" parent="globals/LandBereshitGame" pc="268442970" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268442972" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268442982" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268442991" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268442999" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268443007" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268443021" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268443030" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443035" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443046" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443055" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443060" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443071" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443086" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443100" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443109" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443114" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443125" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443139" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443148" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="79" parent="globals/LandBereshitGame" pc="268443153" symbol="startOrAdvance"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="52" lineNum="117" parent="globals/LandBereshitGame" pc="268443155" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="52" lineNum="117" parent="globals/LandBereshitGame" pc="268443157" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="52" lineNum="117" parent="globals/LandBereshitGame" pc="268443167" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="53" lineNum="83" parent="globals/LandBereshitGame" pc="268443178" symbol="setLeft"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="53" lineNum="83" parent="globals/LandBereshitGame" pc="268443180" symbol="setLeft"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="189" parent="globals/LandBereshitGame" pc="268443190" symbol="tickPeriod"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="189" parent="globals/LandBereshitGame" pc="268443192" symbol="tickPeriod"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="55" lineNum="195" parent="globals/LandBereshitGame" pc="268443195" symbol="padRight"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="55" lineNum="195" parent="globals/LandBereshitGame" pc="268443197" symbol="padRight"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443203" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443205" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443216" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443225" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443230" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443241" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443249" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="82" parent="globals/LandBereshitGame" pc="268443254" symbol="pauseOrBack"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="173" parent="globals/LandBereshitGame" pc="268443256" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="173" parent="globals/LandBereshitGame" pc="268443258" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="173" parent="globals/LandBereshitGame" pc="268443269" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="173" parent="globals/LandBereshitGame" pc="268443281" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="173" parent="globals/LandBereshitGame" pc="268443292" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="194" parent="globals/LandBereshitGame" pc="268443305" symbol="padLeft"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="194" parent="globals/LandBereshitGame" pc="268443307" symbol="padLeft"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="59" lineNum="198" parent="globals/LandBereshitGame" pc="268443313" symbol="safeVx"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="59" lineNum="198" parent="globals/LandBereshitGame" pc="268443315" symbol="safeVx"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="60" lineNum="190" parent="globals/LandBereshitGame" pc="268443321" symbol="animFrame"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="60" lineNum="190" parent="globals/LandBereshitGame" pc="268443323" symbol="animFrame"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="61" lineNum="174" parent="globals/LandBereshitGame" pc="268443329" symbol="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="61" lineNum="174" parent="globals/LandBereshitGame" pc="268443331" symbol="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="62" lineNum="197" parent="globals/LandBereshitGame" pc="268443348" symbol="safeVy"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="62" lineNum="197" parent="globals/LandBereshitGame" pc="268443350" symbol="safeVy"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="63" lineNum="85" parent="globals/LandBereshitGame" pc="268443356" symbol="setThrust"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="63" lineNum="85" parent="globals/LandBereshitGame" pc="268443358" symbol="setThrust"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="64" lineNum="84" parent="globals/LandBereshitGame" pc="268443368" symbol="setRight"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="64" lineNum="84" parent="globals/LandBereshitGame" pc="268443370" symbol="setRight"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="64" parent="globals/LandBereshitGame" pc="268443380" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="65" parent="globals/LandBereshitGame" pc="268443383" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="66" parent="globals/LandBereshitGame" pc="268443390" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="66" parent="globals/LandBereshitGame" pc="268443401" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="66" parent="globals/LandBereshitGame" pc="268443410" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="67" parent="globals/LandBereshitGame" pc="268443431" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="68" parent="globals/LandBereshitGame" pc="268443442" symbol="initialize"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="187" parent="globals/LandBereshitGame" pc="268443451" symbol="verticalSpeed"/>
-        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="187" parent="globals/LandBereshitGame" pc="268443453" symbol="verticalSpeed"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="188" parent="globals/LandBereshitGame" pc="268440352" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="189" parent="globals/LandBereshitGame" pc="268440355" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="190" parent="globals/LandBereshitGame" pc="268440366" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="191" parent="globals/LandBereshitGame" pc="268440397" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="191" parent="globals/LandBereshitGame" pc="268440419" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="191" parent="globals/LandBereshitGame" pc="268440426" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="192" parent="globals/LandBereshitGame" pc="268440438" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="33" lineNum="195" parent="globals/LandBereshitGame" pc="268440496" symbol="terrainYAt"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="34" lineNum="88" parent="globals/LandBereshitGame" pc="268440505" symbol="tapThrust"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="34" lineNum="88" parent="globals/LandBereshitGame" pc="268440507" symbol="tapThrust"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="34" lineNum="88" parent="globals/LandBereshitGame" pc="268440528" symbol="tapThrust"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440541" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440543" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440552" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440561" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440569" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440577" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440585" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440593" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="35" lineNum="183" parent="globals/LandBereshitGame" pc="268440601" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="87" parent="globals/LandBereshitGame" pc="268440610" symbol="tapRotate"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="87" parent="globals/LandBereshitGame" pc="268440612" symbol="tapRotate"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="87" parent="globals/LandBereshitGame" pc="268440623" symbol="tapRotate"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="36" lineNum="87" parent="globals/LandBereshitGame" pc="268440638" symbol="tapRotate"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="37" lineNum="208" parent="globals/LandBereshitGame" pc="268440649" symbol="padY"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="37" lineNum="208" parent="globals/LandBereshitGame" pc="268440651" symbol="padY"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="38" lineNum="200" parent="globals/LandBereshitGame" pc="268440657" symbol="horizontalSpeed"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="38" lineNum="200" parent="globals/LandBereshitGame" pc="268440659" symbol="horizontalSpeed"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="39" lineNum="73" parent="globals/LandBereshitGame" pc="268440665" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="39" lineNum="73" parent="globals/LandBereshitGame" pc="268440668" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="39" lineNum="73" parent="globals/LandBereshitGame" pc="268440697" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="161" parent="globals/LandBereshitGame" pc="268440714" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="162" parent="globals/LandBereshitGame" pc="268440717" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="163" parent="globals/LandBereshitGame" pc="268440732" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="164" parent="globals/LandBereshitGame" pc="268440756" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="164" parent="globals/LandBereshitGame" pc="268440771" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="164" parent="globals/LandBereshitGame" pc="268440786" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="165" parent="globals/LandBereshitGame" pc="268440801" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440839" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440854" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440863" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440871" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440879" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440887" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440895" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="166" parent="globals/LandBereshitGame" pc="268440903" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="168" parent="globals/LandBereshitGame" pc="268440909" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="168" parent="globals/LandBereshitGame" pc="268440915" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="169" parent="globals/LandBereshitGame" pc="268440953" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="169" parent="globals/LandBereshitGame" pc="268440964" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="170" parent="globals/LandBereshitGame" pc="268440996" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="170" parent="globals/LandBereshitGame" pc="268441007" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="171" parent="globals/LandBereshitGame" pc="268441039" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="40" lineNum="172" parent="globals/LandBereshitGame" pc="268441068" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="72" parent="globals/LandBereshitGame" pc="268441071" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="72" parent="globals/LandBereshitGame" pc="268441074" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="72" parent="globals/LandBereshitGame" pc="268441093" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="41" lineNum="72" parent="globals/LandBereshitGame" pc="268441108" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="42" lineNum="203" parent="globals/LandBereshitGame" pc="268441121" symbol="pointX"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="42" lineNum="203" parent="globals/LandBereshitGame" pc="268441123" symbol="pointX"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="43" lineNum="204" parent="globals/LandBereshitGame" pc="268441132" symbol="pointY"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="43" lineNum="204" parent="globals/LandBereshitGame" pc="268441134" symbol="pointY"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="175" parent="globals/LandBereshitGame" pc="268441143" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="176" parent="globals/LandBereshitGame" pc="268441146" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="177" parent="globals/LandBereshitGame" pc="268441161" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="178" parent="globals/LandBereshitGame" pc="268441189" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="178" parent="globals/LandBereshitGame" pc="268441196" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="179" parent="globals/LandBereshitGame" pc="268441202" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="180" parent="globals/LandBereshitGame" pc="268441214" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="181" parent="globals/LandBereshitGame" pc="268441252" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="181" parent="globals/LandBereshitGame" pc="268441266" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="181" parent="globals/LandBereshitGame" pc="268441278" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="44" lineNum="181" parent="globals/LandBereshitGame" pc="268441286" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="45" lineNum="211" parent="globals/LandBereshitGame" pc="268441297" symbol="safeAngle"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="45" lineNum="211" parent="globals/LandBereshitGame" pc="268441299" symbol="safeAngle"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="120" parent="globals/LandBereshitGame" pc="268441305" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="121" parent="globals/LandBereshitGame" pc="268441308" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="121" parent="globals/LandBereshitGame" pc="268441319" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="122" parent="globals/LandBereshitGame" pc="268441324" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="122" parent="globals/LandBereshitGame" pc="268441339" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="123" parent="globals/LandBereshitGame" pc="268441358" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="124" parent="globals/LandBereshitGame" pc="268441361" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="124" parent="globals/LandBereshitGame" pc="268441378" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="125" parent="globals/LandBereshitGame" pc="268441385" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="125" parent="globals/LandBereshitGame" pc="268441402" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="126" parent="globals/LandBereshitGame" pc="268441409" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="127" parent="globals/LandBereshitGame" pc="268441416" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="128" parent="globals/LandBereshitGame" pc="268441431" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="130" parent="globals/LandBereshitGame" pc="268441441" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="131" parent="globals/LandBereshitGame" pc="268441459" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="131" parent="globals/LandBereshitGame" pc="268441478" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="133" parent="globals/LandBereshitGame" pc="268441489" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="134" parent="globals/LandBereshitGame" pc="268441507" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="136" parent="globals/LandBereshitGame" pc="268441514" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="137" parent="globals/LandBereshitGame" pc="268441532" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="138" parent="globals/LandBereshitGame" pc="268441540" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="139" parent="globals/LandBereshitGame" pc="268441543" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="140" parent="globals/LandBereshitGame" pc="268441563" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="141" parent="globals/LandBereshitGame" pc="268441578" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="142" parent="globals/LandBereshitGame" pc="268441586" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="142" parent="globals/LandBereshitGame" pc="268441604" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="142" parent="globals/LandBereshitGame" pc="268441614" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="143" parent="globals/LandBereshitGame" pc="268441625" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="143" parent="globals/LandBereshitGame" pc="268441640" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="143" parent="globals/LandBereshitGame" pc="268441648" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="144" parent="globals/LandBereshitGame" pc="268441655" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="145" parent="globals/LandBereshitGame" pc="268441685" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="146" parent="globals/LandBereshitGame" pc="268441712" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="146" parent="globals/LandBereshitGame" pc="268441721" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="148" parent="globals/LandBereshitGame" pc="268441731" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="149" parent="globals/LandBereshitGame" pc="268441749" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="149" parent="globals/LandBereshitGame" pc="268441759" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="150" parent="globals/LandBereshitGame" pc="268441777" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="151" parent="globals/LandBereshitGame" pc="268441786" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="151" parent="globals/LandBereshitGame" pc="268441804" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="152" parent="globals/LandBereshitGame" pc="268441822" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="152" parent="globals/LandBereshitGame" pc="268441846" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="152" parent="globals/LandBereshitGame" pc="268441860" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="153" parent="globals/LandBereshitGame" pc="268441866" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="154" parent="globals/LandBereshitGame" pc="268441876" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="155" parent="globals/LandBereshitGame" pc="268441886" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="156" parent="globals/LandBereshitGame" pc="268441898" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="156" parent="globals/LandBereshitGame" pc="268441909" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="157" parent="globals/LandBereshitGame" pc="268441925" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="157" parent="globals/LandBereshitGame" pc="268441937" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="157" parent="globals/LandBereshitGame" pc="268441947" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="46" lineNum="158" parent="globals/LandBereshitGame" pc="268441958" symbol="tick"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="47" lineNum="205" parent="globals/LandBereshitGame" pc="268441961" symbol="pointCount"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="47" lineNum="205" parent="globals/LandBereshitGame" pc="268441963" symbol="pointCount"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="90" parent="globals/LandBereshitGame" pc="268441966" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="91" parent="globals/LandBereshitGame" pc="268441969" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="92" parent="globals/LandBereshitGame" pc="268441982" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="93" parent="globals/LandBereshitGame" pc="268442017" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="94" parent="globals/LandBereshitGame" pc="268442052" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="95" parent="globals/LandBereshitGame" pc="268442074" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="96" parent="globals/LandBereshitGame" pc="268442109" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="97" parent="globals/LandBereshitGame" pc="268442144" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="98" parent="globals/LandBereshitGame" pc="268442179" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="99" parent="globals/LandBereshitGame" pc="268442214" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="100" parent="globals/LandBereshitGame" pc="268442249" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442284" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442292" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442300" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442308" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442316" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442324" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442332" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442340" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="101" parent="globals/LandBereshitGame" pc="268442348" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442356" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442366" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442376" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442411" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442419" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442427" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442439" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="102" parent="globals/LandBereshitGame" pc="268442447" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="48" lineNum="103" parent="globals/LandBereshitGame" pc="268442455" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="106" parent="globals/LandBereshitGame" pc="268442467" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="107" parent="globals/LandBereshitGame" pc="268442469" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442477" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442487" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="108" parent="globals/LandBereshitGame" pc="268442497" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442507" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442522" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442538" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442554" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442575" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442596" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442613" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442630" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442647" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="109" parent="globals/LandBereshitGame" pc="268442664" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="110" parent="globals/LandBereshitGame" pc="268442684" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442692" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442702" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="111" parent="globals/LandBereshitGame" pc="268442712" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442722" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442737" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442753" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442769" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442786" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442807" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442828" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442845" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442862" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="112" parent="globals/LandBereshitGame" pc="268442879" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442899" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442909" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="114" parent="globals/LandBereshitGame" pc="268442919" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268442929" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268442944" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268442960" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268442976" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268442993" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268443010" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268443031" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268443052" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268443069" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="49" lineNum="115" parent="globals/LandBereshitGame" pc="268443086" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="198" parent="globals/LandBereshitGame" pc="268443104" symbol="altitude"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="198" parent="globals/LandBereshitGame" pc="268443107" symbol="altitude"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="198" parent="globals/LandBereshitGame" pc="268443137" symbol="altitude"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="198" parent="globals/LandBereshitGame" pc="268443144" symbol="altitude"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="50" lineNum="198" parent="globals/LandBereshitGame" pc="268443150" symbol="altitude"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="75" parent="globals/LandBereshitGame" pc="268443153" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443155" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443165" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443174" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443182" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443190" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443204" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="76" parent="globals/LandBereshitGame" pc="268443213" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443218" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443229" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="77" parent="globals/LandBereshitGame" pc="268443238" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443243" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443254" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443269" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443283" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="78" parent="globals/LandBereshitGame" pc="268443292" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="79" parent="globals/LandBereshitGame" pc="268443297" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="79" parent="globals/LandBereshitGame" pc="268443308" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="79" parent="globals/LandBereshitGame" pc="268443322" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="79" parent="globals/LandBereshitGame" pc="268443331" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="51" lineNum="80" parent="globals/LandBereshitGame" pc="268443336" symbol="startOrAdvance"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="52" lineNum="118" parent="globals/LandBereshitGame" pc="268443338" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="52" lineNum="118" parent="globals/LandBereshitGame" pc="268443340" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="52" lineNum="118" parent="globals/LandBereshitGame" pc="268443350" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="53" lineNum="84" parent="globals/LandBereshitGame" pc="268443361" symbol="setLeft"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="53" lineNum="84" parent="globals/LandBereshitGame" pc="268443363" symbol="setLeft"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="184" parent="globals/LandBereshitGame" pc="268443373" symbol="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="184" parent="globals/LandBereshitGame" pc="268443375" symbol="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="184" parent="globals/LandBereshitGame" pc="268443391" symbol="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="184" parent="globals/LandBereshitGame" pc="268443408" symbol="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="54" lineNum="184" parent="globals/LandBereshitGame" pc="268443422" symbol="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="55" lineNum="201" parent="globals/LandBereshitGame" pc="268443438" symbol="tickPeriod"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="55" lineNum="201" parent="globals/LandBereshitGame" pc="268443440" symbol="tickPeriod"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="207" parent="globals/LandBereshitGame" pc="268443443" symbol="padRight"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="56" lineNum="207" parent="globals/LandBereshitGame" pc="268443445" symbol="padRight"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443451" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443453" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443464" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443473" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443478" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443489" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443497" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="57" lineNum="83" parent="globals/LandBereshitGame" pc="268443502" symbol="pauseOrBack"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="185" parent="globals/LandBereshitGame" pc="268443504" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="185" parent="globals/LandBereshitGame" pc="268443506" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="185" parent="globals/LandBereshitGame" pc="268443517" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="185" parent="globals/LandBereshitGame" pc="268443529" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="58" lineNum="185" parent="globals/LandBereshitGame" pc="268443540" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="59" lineNum="206" parent="globals/LandBereshitGame" pc="268443553" symbol="padLeft"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="59" lineNum="206" parent="globals/LandBereshitGame" pc="268443555" symbol="padLeft"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="60" lineNum="210" parent="globals/LandBereshitGame" pc="268443561" symbol="safeVx"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="60" lineNum="210" parent="globals/LandBereshitGame" pc="268443563" symbol="safeVx"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="61" lineNum="202" parent="globals/LandBereshitGame" pc="268443569" symbol="animFrame"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="61" lineNum="202" parent="globals/LandBereshitGame" pc="268443571" symbol="animFrame"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="62" lineNum="186" parent="globals/LandBereshitGame" pc="268443577" symbol="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="62" lineNum="186" parent="globals/LandBereshitGame" pc="268443579" symbol="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="63" lineNum="209" parent="globals/LandBereshitGame" pc="268443596" symbol="safeVy"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="63" lineNum="209" parent="globals/LandBereshitGame" pc="268443598" symbol="safeVy"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="64" lineNum="86" parent="globals/LandBereshitGame" pc="268443604" symbol="setThrust"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="64" lineNum="86" parent="globals/LandBereshitGame" pc="268443606" symbol="setThrust"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="85" parent="globals/LandBereshitGame" pc="268443616" symbol="setRight"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="65" lineNum="85" parent="globals/LandBereshitGame" pc="268443618" symbol="setRight"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="65" parent="globals/LandBereshitGame" pc="268443628" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="66" parent="globals/LandBereshitGame" pc="268443631" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="67" parent="globals/LandBereshitGame" pc="268443638" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="67" parent="globals/LandBereshitGame" pc="268443649" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="67" parent="globals/LandBereshitGame" pc="268443658" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="68" parent="globals/LandBereshitGame" pc="268443679" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="66" lineNum="69" parent="globals/LandBereshitGame" pc="268443690" symbol="initialize"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="67" lineNum="199" parent="globals/LandBereshitGame" pc="268443699" symbol="verticalSpeed"/>
+        <entry filename="/root/garmin-land-bereshit/source/LandBereshitGame.mc" id="67" lineNum="199" parent="globals/LandBereshitGame" pc="268443701" symbol="verticalSpeed"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
         <entry field="true" id="15" symbol="&lt;globals/LandBereshitView/&lt;&gt;_vibeSuccess&gt;"/>
-        <entry id="56" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
+        <entry id="57" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;"/>
         <entry id="26" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawWarnings&gt;"/>
         <entry id="7" object="true" symbol="LandBereshitGame"/>
-        <entry id="88" method="true" symbol="terrainYAt"/>
+        <entry id="90" method="true" symbol="terrainYAt"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
         <entry field="true" id="32" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_anim&gt;"/>
         <entry id="25" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawTerrain&gt;"/>
         <entry field="true" id="34" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_gravity&gt;"/>
-        <entry field="true" id="42" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_rotationSpeed&gt;"/>
-        <entry id="92" method="true" symbol="verticalSpeed"/>
+        <entry field="true" id="43" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_rotationSpeed&gt;"/>
+        <entry id="94" method="true" symbol="verticalSpeed"/>
         <entry id="8" object="true" symbol="LandBereshitView"/>
-        <entry id="68" method="true" symbol="pauseOrBack"/>
-        <entry id="83" method="true" symbol="setThrust"/>
+        <entry id="70" method="true" symbol="pauseOrBack"/>
+        <entry id="85" method="true" symbol="setThrust"/>
+        <entry id="66" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;"/>
         <entry id="19" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawHud&gt;"/>
         <entry id="23" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawStart&gt;"/>
-        <entry id="67" method="true" symbol="padY"/>
+        <entry id="69" method="true" symbol="padY"/>
         <entry id="8390424" module="true" symbol="Storage"/>
-        <entry field="true" id="78" symbol="score"/>
+        <entry field="true" id="80" symbol="score"/>
         <entry field="true" id="8392202" symbol="angle"/>
-        <entry field="true" id="59" symbol="highScore"/>
-        <entry id="60" method="true" symbol="horizontalSpeed"/>
+        <entry field="true" id="60" symbol="highScore"/>
+        <entry id="61" method="true" symbol="horizontalSpeed"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="51" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_ty&gt;"/>
+        <entry field="true" id="52" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_ty&gt;"/>
         <entry id="8389554" method="true" symbol="onKeyReleased"/>
-        <entry field="true" id="50" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_tx&gt;"/>
-        <entry id="69" method="true" symbol="pointCount"/>
-        <entry field="true" id="96" symbol="AppName"/>
+        <entry field="true" id="51" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_tx&gt;"/>
+        <entry id="71" method="true" symbol="pointCount"/>
+        <entry field="true" id="98" symbol="AppName"/>
         <entry field="true" id="8388963" method="true" symbol="altitude"/>
-        <entry id="71" method="true" symbol="pointY"/>
-        <entry id="70" method="true" symbol="pointX"/>
+        <entry id="73" method="true" symbol="pointY"/>
+        <entry id="72" method="true" symbol="pointX"/>
         <entry id="24" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawSuccess&gt;"/>
         <entry id="4" module="true" symbol="globals/Rez/Strings"/>
-        <entry id="53" method="true" symbol="animFrame"/>
-        <entry field="true" id="48" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_thrustPower&gt;"/>
+        <entry id="54" method="true" symbol="animFrame"/>
+        <entry field="true" id="49" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_thrustPower&gt;"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="8389081" method="true" symbol="onBack"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
-        <entry id="65" method="true" symbol="padLeft"/>
+        <entry id="67" method="true" symbol="padLeft"/>
         <entry field="true" id="14" symbol="&lt;globals/LandBereshitView/&lt;&gt;_vibeCrash&gt;"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
-        <entry id="82" method="true" symbol="setRight"/>
-        <entry id="52" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;"/>
-        <entry field="true" id="94" symbol="vy"/>
-        <entry field="true" id="93" symbol="vx"/>
+        <entry id="84" method="true" symbol="setRight"/>
+        <entry id="53" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;"/>
+        <entry field="true" id="42" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_rotVel&gt;"/>
+        <entry field="true" id="96" symbol="vy"/>
+        <entry field="true" id="95" symbol="vx"/>
         <entry id="8389553" method="true" symbol="onKeyPressed"/>
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
-        <entry id="86" method="true" symbol="tapRotate"/>
+        <entry id="88" method="true" symbol="tapRotate"/>
         <entry id="28" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;fireVibe&gt;"/>
-        <entry id="72" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
-        <entry id="80" method="true" symbol="setLeft"/>
-        <entry id="87" method="true" symbol="tapThrust"/>
+        <entry id="74" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;"/>
+        <entry id="82" method="true" symbol="setLeft"/>
+        <entry id="89" method="true" symbol="tapThrust"/>
         <entry field="true" id="13" symbol="&lt;globals/LandBereshitView/&lt;&gt;_timer&gt;"/>
         <entry id="21" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawPad&gt;"/>
         <entry id="8388987" method="true" symbol="vibrate"/>
-        <entry id="90" method="true" symbol="tick"/>
-        <entry field="true" id="58" symbol="fuel"/>
+        <entry id="92" method="true" symbol="tick"/>
+        <entry field="true" id="59" symbol="fuel"/>
         <entry field="true" id="41" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_rightHeld&gt;"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
-        <entry field="true" id="57" symbol="crashReason"/>
-        <entry field="true" id="46" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_tapThrustTicks&gt;"/>
+        <entry field="true" id="58" symbol="crashReason"/>
+        <entry field="true" id="47" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_tapThrustTicks&gt;"/>
         <entry field="true" id="37" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_padBonus&gt;"/>
         <entry id="30" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;stopTimer&gt;"/>
         <entry field="true" id="39" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_padRight&gt;"/>
@@ -620,41 +638,41 @@
         <entry field="true" id="9" symbol="&lt;globals/LandBereshitDelegate/&lt;&gt;_game&gt;"/>
         <entry id="8389619" method="true" symbol="onSelect"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
-        <entry id="79" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
-        <entry id="85" method="true" symbol="startOrAdvance"/>
+        <entry id="81" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;"/>
+        <entry id="87" method="true" symbol="startOrAdvance"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry id="77" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
-        <entry field="true" id="95" symbol="LauncherIcon"/>
+        <entry id="79" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;"/>
+        <entry field="true" id="97" symbol="LauncherIcon"/>
         <entry id="8388610" symbol="statics"/>
         <entry id="8389123" method="true" symbol="onShow"/>
-        <entry field="true" id="89" symbol="thrusting"/>
+        <entry field="true" id="91" symbol="thrusting"/>
         <entry field="true" id="11" symbol="&lt;globals/LandBereshitView/&lt;&gt;_game&gt;"/>
-        <entry id="66" method="true" symbol="padRight"/>
+        <entry id="68" method="true" symbol="padRight"/>
         <entry id="8389350" module="true" symbol="globals"/>
-        <entry id="76" method="true" symbol="safeVy"/>
-        <entry id="75" method="true" symbol="safeVx"/>
-        <entry id="74" method="true" symbol="safeAngle"/>
+        <entry id="78" method="true" symbol="safeVy"/>
+        <entry id="77" method="true" symbol="safeVx"/>
+        <entry id="76" method="true" symbol="safeAngle"/>
         <entry id="8388770" module="true" object="true" symbol="Strings"/>
         <entry id="20" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawLander&gt;"/>
-        <entry field="true" id="61" symbol="isNewHighScore"/>
+        <entry field="true" id="62" symbol="isNewHighScore"/>
         <entry id="6" object="true" symbol="LandBereshitDelegate"/>
         <entry id="29" method="true" symbol="onTick"/>
         <entry field="true" id="35" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_lastThrustHeld&gt;"/>
         <entry id="8388702" method="true" symbol="initialize"/>
-        <entry field="true" id="64" symbol="level"/>
+        <entry field="true" id="65" symbol="level"/>
         <entry id="8388641" module="true" symbol="Math"/>
         <entry field="true" id="38" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_padLeft&gt;"/>
-        <entry id="73" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
+        <entry id="75" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;"/>
         <entry id="8389280" method="true" symbol="getInitialView"/>
         <entry field="true" id="33" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_fuelBurn&gt;"/>
-        <entry id="91" method="true" symbol="tickPeriod"/>
+        <entry id="93" method="true" symbol="tickPeriod"/>
         <entry field="true" id="16" symbol="&lt;globals/LandBereshitView/&lt;&gt;_vibeThrust&gt;"/>
-        <entry field="true" id="49" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_tick&gt;"/>
-        <entry id="54" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
+        <entry field="true" id="50" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_tick&gt;"/>
+        <entry id="55" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;"/>
         <entry id="8389097" method="true" symbol="onKey"/>
         <entry id="17" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawBackground&gt;"/>
-        <entry field="true" id="63" symbol="lastFuelBonus"/>
-        <entry id="55" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
+        <entry field="true" id="64" symbol="lastFuelBonus"/>
+        <entry id="56" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;"/>
         <entry id="8388646" module="true" object="true" symbol="Timer"/>
         <entry field="true" id="8389487" symbol="state"/>
         <entry id="8388636" module="true" symbol="Attention"/>
@@ -663,19 +681,19 @@
         <entry id="22" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawPanel&gt;"/>
         <entry id="18" method="true" symbol="&lt;globals/LandBereshitView/&lt;&gt;drawCrash&gt;"/>
         <entry id="31" method="true" symbol="syncTimer"/>
-        <entry field="true" id="62" symbol="lastCleanBonus"/>
+        <entry field="true" id="63" symbol="lastCleanBonus"/>
         <entry id="8389125" method="true" symbol="onHide"/>
         <entry id="5" object="true" symbol="LandBereshitApp"/>
         <entry field="true" id="12" symbol="&lt;globals/LandBereshitView/&lt;&gt;_running&gt;"/>
-        <entry field="true" id="45" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_safeVy&gt;"/>
-        <entry field="true" id="44" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_safeVx&gt;"/>
-        <entry id="81" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
+        <entry field="true" id="46" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_safeVy&gt;"/>
+        <entry field="true" id="45" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_safeVx&gt;"/>
+        <entry id="83" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;"/>
         <entry id="8388635" module="true" symbol="Application"/>
         <entry field="true" id="8390079" symbol="y"/>
         <entry field="true" id="8390078" symbol="x"/>
-        <entry id="84" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
-        <entry field="true" id="43" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_safeAngle&gt;"/>
-        <entry field="true" id="47" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_thrustHeld&gt;"/>
+        <entry id="86" method="true" symbol="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;"/>
+        <entry field="true" id="44" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_safeAngle&gt;"/>
+        <entry field="true" id="48" symbol="&lt;globals/LandBereshitGame/&lt;&gt;_thrustHeld&gt;"/>
     </symbolTable>
     <localVars>
         <entry endPc="268435616" name="game" stackId="1" startPc="268435540"/>
@@ -735,40 +753,41 @@
         <entry arg="true" endPc="268440504" name="px" stackId="1" startPc="268440352"/>
         <entry endPc="268440495" name="i" stackId="2" startPc="268440366"/>
         <entry endPc="268440482" name="dx" stackId="3" startPc="268440397"/>
-        <entry arg="true" endPc="268440601" name="reason" stackId="1" startPc="268440541"/>
-        <entry arg="true" endPc="268440643" name="dir" stackId="1" startPc="268440602"/>
-        <entry endPc="268440702" name="e" stackId="1" startPc="268440692"/>
-        <entry arg="true" endPc="268440999" name="px" stackId="1" startPc="268440709"/>
-        <entry arg="true" endPc="268440999" name="ground" stackId="2" startPc="268440709"/>
-        <entry endPc="268440999" name="onPad" stackId="3" startPc="268440712"/>
-        <entry endPc="268440999" name="avx" stackId="4" startPc="268440712"/>
-        <entry endPc="268440999" name="avy" stackId="5" startPc="268440712"/>
-        <entry endPc="268440999" name="aa" stackId="6" startPc="268440712"/>
-        <entry endPc="268441048" name="saved" stackId="1" startPc="268441003"/>
-        <entry arg="true" endPc="268441060" name="i" stackId="1" startPc="268441050"/>
-        <entry arg="true" endPc="268441071" name="i" stackId="1" startPc="268441061"/>
-        <entry arg="true" endPc="268441225" name="avy" stackId="1" startPc="268441072"/>
-        <entry arg="true" endPc="268441225" name="avx" stackId="2" startPc="268441072"/>
-        <entry arg="true" endPc="268441225" name="aa" stackId="3" startPc="268441072"/>
-        <entry endPc="268441224" name="smooth" stackId="4" startPc="268441075"/>
-        <entry endPc="268441798" name="event" stackId="1" startPc="268441237"/>
-        <entry endPc="268441798" name="applyingThrust" stackId="2" startPc="268441237"/>
-        <entry endPc="268441583" name="absAng" stackId="3" startPc="268441434"/>
-        <entry endPc="268441798" name="px" stackId="4" startPc="268441237"/>
-        <entry endPc="268441798" name="py" stackId="5" startPc="268441237"/>
-        <entry endPc="268441798" name="ground" stackId="6" startPc="268441237"/>
-        <entry arg="true" endPc="268442283" name="lvl" stackId="1" startPc="268441804"/>
-        <entry endPc="268442282" name="tier" stackId="2" startPc="268441807"/>
-        <entry arg="true" endPc="268442920" name="tier" stackId="1" startPc="268442284"/>
-        <entry endPc="268442969" name="alt" stackId="1" startPc="268442924"/>
-        <entry arg="true" endPc="268443177" name="i" stackId="1" startPc="268443155"/>
-        <entry arg="true" endPc="268443177" name="px" stackId="2" startPc="268443155"/>
-        <entry arg="true" endPc="268443177" name="py" stackId="3" startPc="268443155"/>
-        <entry arg="true" endPc="268443189" name="held" stackId="1" startPc="268443178"/>
-        <entry arg="true" endPc="268443347" name="v" stackId="1" startPc="268443329"/>
-        <entry arg="true" endPc="268443367" name="held" stackId="1" startPc="268443356"/>
-        <entry arg="true" endPc="268443379" name="held" stackId="1" startPc="268443368"/>
-        <entry endPc="268443430" name="i" stackId="1" startPc="268443401"/>
+        <entry arg="true" endPc="268440609" name="reason" stackId="1" startPc="268440541"/>
+        <entry arg="true" endPc="268440648" name="dir" stackId="1" startPc="268440610"/>
+        <entry endPc="268440707" name="e" stackId="1" startPc="268440697"/>
+        <entry arg="true" endPc="268441070" name="px" stackId="1" startPc="268440714"/>
+        <entry arg="true" endPc="268441070" name="ground" stackId="2" startPc="268440714"/>
+        <entry endPc="268441070" name="onPad" stackId="3" startPc="268440717"/>
+        <entry endPc="268441070" name="avx" stackId="4" startPc="268440717"/>
+        <entry endPc="268441070" name="avy" stackId="5" startPc="268440717"/>
+        <entry endPc="268441070" name="aa" stackId="6" startPc="268440717"/>
+        <entry endPc="268441119" name="saved" stackId="1" startPc="268441074"/>
+        <entry arg="true" endPc="268441131" name="i" stackId="1" startPc="268441121"/>
+        <entry arg="true" endPc="268441142" name="i" stackId="1" startPc="268441132"/>
+        <entry arg="true" endPc="268441296" name="avy" stackId="1" startPc="268441143"/>
+        <entry arg="true" endPc="268441296" name="avx" stackId="2" startPc="268441143"/>
+        <entry arg="true" endPc="268441296" name="aa" stackId="3" startPc="268441143"/>
+        <entry endPc="268441295" name="smooth" stackId="4" startPc="268441146"/>
+        <entry endPc="268441960" name="rotInput" stackId="1" startPc="268441308"/>
+        <entry endPc="268441960" name="event" stackId="2" startPc="268441308"/>
+        <entry endPc="268441960" name="applyingThrust" stackId="3" startPc="268441308"/>
+        <entry endPc="268441727" name="absAng" stackId="4" startPc="268441578"/>
+        <entry endPc="268441960" name="px" stackId="5" startPc="268441308"/>
+        <entry endPc="268441960" name="py" stackId="6" startPc="268441308"/>
+        <entry endPc="268441960" name="ground" stackId="7" startPc="268441308"/>
+        <entry arg="true" endPc="268442466" name="lvl" stackId="1" startPc="268441966"/>
+        <entry endPc="268442465" name="tier" stackId="2" startPc="268441969"/>
+        <entry arg="true" endPc="268443103" name="tier" stackId="1" startPc="268442467"/>
+        <entry endPc="268443152" name="alt" stackId="1" startPc="268443107"/>
+        <entry arg="true" endPc="268443360" name="i" stackId="1" startPc="268443338"/>
+        <entry arg="true" endPc="268443360" name="px" stackId="2" startPc="268443338"/>
+        <entry arg="true" endPc="268443360" name="py" stackId="3" startPc="268443338"/>
+        <entry arg="true" endPc="268443372" name="held" stackId="1" startPc="268443361"/>
+        <entry arg="true" endPc="268443595" name="v" stackId="1" startPc="268443577"/>
+        <entry arg="true" endPc="268443615" name="held" stackId="1" startPc="268443604"/>
+        <entry arg="true" endPc="268443627" name="held" stackId="1" startPc="268443616"/>
+        <entry endPc="268443678" name="i" stackId="1" startPc="268443649"/>
     </localVars>
     <deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B4432-00"/>
     <annotations>
@@ -782,8 +801,8 @@
         <dataEntry label="globals/LandBereshitDelegate" offset="222" parentId="globals" symbolId="LandBereshitDelegate" type="class"/>
         <dataEntry label="globals/LandBereshitView" offset="329" parentId="globals" symbolId="LandBereshitView" type="class"/>
         <dataEntry label="globals/LandBereshitGame" offset="589" parentId="globals" symbolId="LandBereshitGame" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="1245" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="1280" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1263" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1298" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="LandBereshitApp" startPc="268435460">
@@ -917,118 +936,121 @@
         <functionEntry accessMode="public" endPc="268440540" name="tapThrust" parent="LandBereshitGame" startPc="268440505">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268440601" name="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;" parent="LandBereshitGame" startPc="268440541">
+        <functionEntry accessMode="private" endPc="268440609" name="&lt;globals/LandBereshitGame/&lt;&gt;crash&gt;" parent="LandBereshitGame" startPc="268440541">
             <param id="reason"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268440643" name="tapRotate" parent="LandBereshitGame" startPc="268440602">
+        <functionEntry accessMode="public" endPc="268440648" name="tapRotate" parent="LandBereshitGame" startPc="268440610">
             <param id="dir"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268440651" name="padY" parent="LandBereshitGame" startPc="268440644">
+        <functionEntry accessMode="public" endPc="268440656" name="padY" parent="LandBereshitGame" startPc="268440649">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268440659" name="horizontalSpeed" parent="LandBereshitGame" startPc="268440652">
+        <functionEntry accessMode="public" endPc="268440664" name="horizontalSpeed" parent="LandBereshitGame" startPc="268440657">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268440708" name="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;" parent="LandBereshitGame" startPc="268440660">
+        <functionEntry accessMode="private" endPc="268440713" name="&lt;globals/LandBereshitGame/&lt;&gt;saveHighScore&gt;" parent="LandBereshitGame" startPc="268440665">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268440999" name="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;" parent="LandBereshitGame" startPc="268440709">
+        <functionEntry accessMode="private" endPc="268441070" name="&lt;globals/LandBereshitGame/&lt;&gt;resolveTouchdown&gt;" parent="LandBereshitGame" startPc="268440714">
             <param id="px"/>
             <param id="ground"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268441049" name="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;" parent="LandBereshitGame" startPc="268441000">
+        <functionEntry accessMode="private" endPc="268441120" name="&lt;globals/LandBereshitGame/&lt;&gt;readHighScore&gt;" parent="LandBereshitGame" startPc="268441071">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441060" name="pointX" parent="LandBereshitGame" startPc="268441050">
+        <functionEntry accessMode="public" endPc="268441131" name="pointX" parent="LandBereshitGame" startPc="268441121">
             <param id="i"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441071" name="pointY" parent="LandBereshitGame" startPc="268441061">
+        <functionEntry accessMode="public" endPc="268441142" name="pointY" parent="LandBereshitGame" startPc="268441132">
             <param id="i"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268441225" name="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;" parent="LandBereshitGame" startPc="268441072">
+        <functionEntry accessMode="private" endPc="268441296" name="&lt;globals/LandBereshitGame/&lt;&gt;scoreLanding&gt;" parent="LandBereshitGame" startPc="268441143">
             <param id="avy"/>
             <param id="avx"/>
             <param id="aa"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441233" name="safeAngle" parent="LandBereshitGame" startPc="268441226">
+        <functionEntry accessMode="public" endPc="268441304" name="safeAngle" parent="LandBereshitGame" startPc="268441297">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441798" name="tick" parent="LandBereshitGame" startPc="268441234">
+        <functionEntry accessMode="public" endPc="268441960" name="tick" parent="LandBereshitGame" startPc="268441305">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441803" name="pointCount" parent="LandBereshitGame" startPc="268441799">
+        <functionEntry accessMode="public" endPc="268441965" name="pointCount" parent="LandBereshitGame" startPc="268441961">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268442283" name="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;" parent="LandBereshitGame" startPc="268441804">
+        <functionEntry accessMode="private" endPc="268442466" name="&lt;globals/LandBereshitGame/&lt;&gt;setupLevel&gt;" parent="LandBereshitGame" startPc="268441966">
             <param id="lvl"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268442920" name="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;" parent="LandBereshitGame" startPc="268442284">
+        <functionEntry accessMode="private" endPc="268443103" name="&lt;globals/LandBereshitGame/&lt;&gt;buildTerrain&gt;" parent="LandBereshitGame" startPc="268442467">
             <param id="tier"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268442969" name="altitude" parent="LandBereshitGame" startPc="268442921">
+        <functionEntry accessMode="public" endPc="268443152" name="altitude" parent="LandBereshitGame" startPc="268443104">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443154" name="startOrAdvance" parent="LandBereshitGame" startPc="268442970">
+        <functionEntry accessMode="public" endPc="268443337" name="startOrAdvance" parent="LandBereshitGame" startPc="268443153">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268443177" name="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;" parent="LandBereshitGame" startPc="268443155">
+        <functionEntry accessMode="private" endPc="268443360" name="&lt;globals/LandBereshitGame/&lt;&gt;setPoint&gt;" parent="LandBereshitGame" startPc="268443338">
             <param id="i"/>
             <param id="px"/>
             <param id="py"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443189" name="setLeft" parent="LandBereshitGame" startPc="268443178">
+        <functionEntry accessMode="public" endPc="268443372" name="setLeft" parent="LandBereshitGame" startPc="268443361">
             <param id="held"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443194" name="tickPeriod" parent="LandBereshitGame" startPc="268443190">
+        <functionEntry accessMode="private" endPc="268443437" name="&lt;globals/LandBereshitGame/&lt;&gt;limitRotVel&gt;" parent="LandBereshitGame" startPc="268443373">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443202" name="padRight" parent="LandBereshitGame" startPc="268443195">
+        <functionEntry accessMode="public" endPc="268443442" name="tickPeriod" parent="LandBereshitGame" startPc="268443438">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443255" name="pauseOrBack" parent="LandBereshitGame" startPc="268443203">
+        <functionEntry accessMode="public" endPc="268443450" name="padRight" parent="LandBereshitGame" startPc="268443443">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268443304" name="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;" parent="LandBereshitGame" startPc="268443256">
+        <functionEntry accessMode="public" endPc="268443503" name="pauseOrBack" parent="LandBereshitGame" startPc="268443451">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443312" name="padLeft" parent="LandBereshitGame" startPc="268443305">
+        <functionEntry accessMode="private" endPc="268443552" name="&lt;globals/LandBereshitGame/&lt;&gt;clampAngle&gt;" parent="LandBereshitGame" startPc="268443504">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443320" name="safeVx" parent="LandBereshitGame" startPc="268443313">
+        <functionEntry accessMode="public" endPc="268443560" name="padLeft" parent="LandBereshitGame" startPc="268443553">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443328" name="animFrame" parent="LandBereshitGame" startPc="268443321">
+        <functionEntry accessMode="public" endPc="268443568" name="safeVx" parent="LandBereshitGame" startPc="268443561">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268443347" name="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;" parent="LandBereshitGame" startPc="268443329">
+        <functionEntry accessMode="public" endPc="268443576" name="animFrame" parent="LandBereshitGame" startPc="268443569">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268443595" name="&lt;globals/LandBereshitGame/&lt;&gt;abs&gt;" parent="LandBereshitGame" startPc="268443577">
             <param id="v"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443355" name="safeVy" parent="LandBereshitGame" startPc="268443348">
+        <functionEntry accessMode="public" endPc="268443603" name="safeVy" parent="LandBereshitGame" startPc="268443596">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443367" name="setThrust" parent="LandBereshitGame" startPc="268443356">
+        <functionEntry accessMode="public" endPc="268443615" name="setThrust" parent="LandBereshitGame" startPc="268443604">
             <param id="held"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443379" name="setRight" parent="LandBereshitGame" startPc="268443368">
+        <functionEntry accessMode="public" endPc="268443627" name="setRight" parent="LandBereshitGame" startPc="268443616">
             <param id="held"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443450" name="initialize" parent="LandBereshitGame" startPc="268443380">
+        <functionEntry accessMode="public" endPc="268443698" name="initialize" parent="LandBereshitGame" startPc="268443628">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443458" name="verticalSpeed" parent="LandBereshitGame" startPc="268443451">
+        <functionEntry accessMode="public" endPc="268443706" name="verticalSpeed" parent="LandBereshitGame" startPc="268443699">
             <documentation/>
         </functionEntry>
     </functions>

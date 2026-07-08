@@ -45,6 +45,7 @@ class LandBereshitGame {
     private var _thrustHeld as Boolean = false;
     private var _lastThrustHeld as Boolean = false;
     private var _tapThrustTicks as Number = 0;
+    private var _rotVel as Number = 0;
     private var _tick as Number = 0;
     private var _anim as Number = 0;
     private var _tx as Array<Number> = new [LB_POINT_COUNT] as Array<Number>;
@@ -83,7 +84,7 @@ class LandBereshitGame {
     public function setLeft(held as Boolean) as Void { _leftHeld = held; }
     public function setRight(held as Boolean) as Void { _rightHeld = held; }
     public function setThrust(held as Boolean) as Void { _thrustHeld = held; }
-    public function tapRotate(dir as Number) as Void { if (state == LB_STATE_PLAYING) { angle += dir * 5; clampAngle(); } }
+    public function tapRotate(dir as Number) as Void { if (state == LB_STATE_PLAYING) { _rotVel += dir; limitRotVel(); } }
     public function tapThrust() as Void { if (state == LB_STATE_PLAYING && fuel > 0) { _tapThrustTicks = 2; } }
 
     private function setupLevel(lvl as Number) as Void {
@@ -92,12 +93,12 @@ class LandBereshitGame {
         _gravity = tier == 1 ? 2 : (tier == 2 ? 3 : 3);
         _thrustPower = tier == 1 ? 6 : 6;
         _fuelBurn = tier == 1 ? 1 : (tier == 2 ? 1 : 2);
-        _rotationSpeed = tier == 1 ? 4 : 5;
-        _safeVy = tier == 1 ? 16 : (tier == 2 ? 14 : 12);
-        _safeVx = tier == 1 ? 13 : (tier == 2 ? 11 : 9);
-        _safeAngle = tier == 1 ? 14 : (tier == 2 ? 11 : 9);
+        _rotationSpeed = tier == 1 ? 3 : (tier == 2 ? 3 : 4);
+        _safeVy = tier == 1 ? 90 : (tier == 2 ? 76 : 64);
+        _safeVx = tier == 1 ? 24 : (tier == 2 ? 20 : 16);
+        _safeAngle = tier == 1 ? 16 : (tier == 2 ? 13 : 10);
         _padBonus = tier == 1 ? 1 : (tier == 2 ? 2 : 3);
-        _tick = 0; _anim = 0; _leftHeld = false; _rightHeld = false; _thrustHeld = false; _lastThrustHeld = false; _tapThrustTicks = 0; thrusting = false;
+        _tick = 0; _anim = 0; _leftHeld = false; _rightHeld = false; _thrustHeld = false; _lastThrustHeld = false; _tapThrustTicks = 0; _rotVel = 0; thrusting = false;
         x = 1950; y = 700; vx = (tier == 1 ? 4 : (tier == 2 ? -8 : 11)); vy = 0; angle = 0; crashReason = ""; lastFuelBonus = 0; lastCleanBonus = 0;
         buildTerrain(tier);
     }
@@ -119,8 +120,17 @@ class LandBereshitGame {
     public function tick() as Number {
         if (state != LB_STATE_PLAYING) { return LB_EVENT_NONE; }
         _tick += 1; _anim = (_anim + 1) % 1000;
-        if (_leftHeld && !_rightHeld) { angle -= _rotationSpeed; }
-        if (_rightHeld && !_leftHeld) { angle += _rotationSpeed; }
+        var rotInput = 0;
+        if (_leftHeld && !_rightHeld) { rotInput = -1; }
+        if (_rightHeld && !_leftHeld) { rotInput = 1; }
+        if (rotInput != 0) {
+            _rotVel += rotInput;
+            limitRotVel();
+        } else {
+            _rotVel = (_rotVel * 2) / 3;
+            if (abs(_rotVel) <= 1) { _rotVel = 0; }
+        }
+        angle += _rotVel;
         clampAngle();
 
         vy += _gravity;
@@ -132,9 +142,10 @@ class LandBereshitGame {
             fuel -= _fuelBurn; if (fuel < 0) { fuel = 0; }
             var absAng = abs(angle); if (absAng > 60) { absAng = 60; }
             vy -= _thrustPower - ((absAng * _thrustPower) / 100);
-            vx += (angle * _thrustPower) / 45;
+            vx += (angle * _thrustPower) / 70;
             if (!_lastThrustHeld) { event = LB_EVENT_THRUST; }
         }
+        vx = (vx * 31) / 32;
         if (_tapThrustTicks > 0) { _tapThrustTicks -= 1; }
         _lastThrustHeld = applyingThrust;
         x += vx; y += vy;
@@ -154,10 +165,10 @@ class LandBereshitGame {
         if (onPad && avy <= _safeVy && avx <= _safeVx && aa <= _safeAngle) {
             scoreLanding(avy, avx, aa); state = LB_STATE_SUCCESS; _leftHeld = false; _rightHeld = false; _thrustHeld = false; _tapThrustTicks = 0; thrusting = false; return LB_EVENT_SUCCESS;
         }
-        if (!onPad) { crash("Missed pad"); }
-        else if (avy > _safeVy) { crash("Too fast"); }
-        else if (avx > _safeVx) { crash("Side drift"); }
-        else { crash("Bad angle"); }
+        if (!onPad) { crash("Missed pad V" + avy + " H" + avx + " A" + aa); }
+        else if (avy > _safeVy) { crash("Too fast V" + avy + "/" + _safeVy); }
+        else if (avx > _safeVx) { crash("Side drift H" + avx + "/" + _safeVx); }
+        else { crash("Bad angle A" + aa + "/" + _safeAngle); }
         return LB_EVENT_CRASH;
     }
 
@@ -169,7 +180,8 @@ class LandBereshitGame {
         score += 500 + (_padBonus * 250) + lastFuelBonus + lastCleanBonus;
         if (score > highScore) { highScore = score; isNewHighScore = true; saveHighScore(); }
     }
-    private function crash(reason as String) as Void { crashReason = reason; state = LB_STATE_CRASH; _leftHeld = false; _rightHeld = false; _thrustHeld = false; _tapThrustTicks = 0; thrusting = false; }
+    private function crash(reason as String) as Void { crashReason = reason; state = LB_STATE_CRASH; _leftHeld = false; _rightHeld = false; _thrustHeld = false; _tapThrustTicks = 0; _rotVel = 0; thrusting = false; }
+    private function limitRotVel() as Void { if (_rotVel < -_rotationSpeed) { _rotVel = -_rotationSpeed; } if (_rotVel > _rotationSpeed) { _rotVel = _rotationSpeed; } }
     private function clampAngle() as Void { if (angle < -75) { angle = -75; } if (angle > 75) { angle = 75; } }
     private function abs(v as Number) as Number { return v < 0 ? -v : v; }
 
